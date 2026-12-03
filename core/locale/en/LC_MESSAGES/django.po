@@ -1212,3 +1212,39 @@ msgstr "Want to talk to a person? Tell the assistant and it will notify the team
 #: nuevo (arreglos rápidos)
 msgid "¿Prefieres WhatsApp?"
 msgstr "Prefer WhatsApp?"
+
+#: nuevo (arreglos rápidos)
+msgid "Webs y servidores"
+msgstr "Websites and servers"
+
+#: nuevo (arreglos rápidos)
+msgid "Ver software a medida"
+msgstr "See custom software"
+
+#: nuevo (arreglos rápidos)
+msgid "Trazabilidad forestal, gestión y modernización de sistemas para empresas"
+msgstr "Forestry traceability, management and legacy-system modernisation for businesses"
+
+#: nuevo (arreglos rápidos)
+msgid "Trazabilidad forestal y EUDR"
+msgstr "Forestry traceability and EUDR"
+
+#: nuevo (arreglos rápidos)
+msgid "Software a medida con Django: trazabilidad forestal GPS y EUDR, gestión de combustible (FuelAxFlow) y modernización de sistemas antiguos. aXXyss Soluciones, Torrent (Valencia)."
+msgstr "Custom software with Django: GPS forestry traceability and EUDR, fuel management (FuelAxFlow) and legacy-system modernisation. aXXyss Soluciones, Torrent (Valencia)."
+
+#: nuevo (arreglos rápidos)
+msgid "Desarrollo software de trazabilidad y gestión para la industria maderera en África central: seguimiento <b>GPS por tronco</b>, de la parcela al aserradero y a la exportación. Sistemas en explotación continua en la República del Congo desde 2006 y en Camerún desde 2013."
+msgstr "I develop traceability and management software for the timber industry in Central Africa: <b>per-log GPS tracking</b> from the plot to the sawmill and export. Systems in continuous operation in the Republic of the Congo since 2006 and in Cameroon since 2013."
+
+#: nuevo (arreglos rápidos)
+msgid "El reglamento europeo contra la deforestación (EUDR) exige geolocalizar la parcela de origen y presentar una declaración de diligencia debida por cada lote. Se aplica desde el <b>30 de diciembre de 2026</b> a medianas y grandes empresas, y desde el <b>30 de junio de 2027</b> a micro y pequeñas empresas. También preparo la información para la certificación OLB."
+msgstr "The EU Deforestation Regulation (EUDR) requires geolocating the plot of origin and submitting a due-diligence statement for each batch. It applies from <b>30 December 2026</b> to medium and large companies, and from <b>30 June 2027</b> to micro and small companies. I also prepare the information for OLB certification."
+
+#: nuevo (arreglos rápidos)
+msgid "Gestión de combustible para el sector forestal, la construcción, la minería y el transporte, con instalación local y sin dependencia de internet. Actualmente en despliegue piloto en Congo y Camerún."
+msgstr "Fuel management for forestry, construction, mining and transport, installed on-premises and with no dependence on the internet. Currently in pilot deployment in Congo and Cameroon."
+
+#: nuevo (arreglos rápidos)
+msgid "Conocer FuelAxFlow"
+msgstr "Discover FuelAxFlow"

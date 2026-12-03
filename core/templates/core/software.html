@@ -1,0 +1,39 @@
+{% extends 'core/base.html' %}
+{% load i18n %}
+{% load static %}
+
+{% block title %}{% trans "Software a medida" %}{% endblock %}
+
+{% block meta_description %}{% blocktrans %}Software a medida con Django: trazabilidad forestal GPS y EUDR, gestión de combustible (FuelAxFlow) y modernización de sistemas antiguos. aXXyss Soluciones, Torrent (Valencia).{% endblocktrans %}{% endblock %}
+
+{% block background %}{% static 'core/img/home-bg.webp' %}{% endblock %}
+
+{% block extra_css %}
+<link rel="preload" as="image" href="{% static 'core/img/home-bg.webp' %}" type="image/webp" fetchpriority="high">
+{% endblock %}
+
+{% block headers %}
+<h1 class="text-white font-weight-black">{% trans "Software a medida" %}</h1>
+<p class="lead text-white mt-3">{% trans "Trazabilidad forestal, gestión y modernización de sistemas para empresas" %}</p>
+{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-9">
+
+        <h2 id="eudr-trazabilidad">{% trans "Trazabilidad forestal y EUDR" %}</h2>
+        <p>{% blocktrans %}Desarrollo software de trazabilidad y gestión para la industria maderera en África central: seguimiento <b>GPS por tronco</b>, de la parcela al aserradero y a la exportación. Sistemas en explotación continua en la República del Congo desde 2006 y en Camerún desde 2013.{% endblocktrans %}</p>
+        <p>{% blocktrans %}El reglamento europeo contra la deforestación (EUDR) exige geolocalizar la parcela de origen y presentar una declaración de diligencia debida por cada lote. Se aplica desde el <b>30 de diciembre de 2026</b> a medianas y grandes empresas, y desde el <b>30 de junio de 2027</b> a micro y pequeñas empresas. También preparo la información para la certificación OLB.{% endblocktrans %}</p>
+
+        <h2>FuelAxFlow</h2>
+        <p>{% blocktrans %}Gestión de combustible para el sector forestal, la construcción, la minería y el transporte, con instalación local y sin dependencia de internet. Actualmente en despliegue piloto en Congo y Camerún.{% endblocktrans %}</p>
+        <p><a href="{% url 'fuelaxflow' %}">{% trans "Conocer FuelAxFlow" %} →</a></p>
+
+        <h2>{% trans "Modernización de sistemas antiguos" %}</h2>
+        <p>{% blocktrans %}Muchas empresas funcionan con aplicaciones de escritorio que ya no dan más de sí. Migro esos sistemas a <b>aplicaciones web con Django</b> sin pérdida de datos y sin interrumpir la operación, sustituyendo módulo a módulo en lugar de reescribir todo de golpe.{% endblocktrans %}</p>
+
+        <p><a class="btn btn-lg btn-cta shadow-lg mt-3" href="{% url 'contact:contact' %}">{% trans "Hablemos de su proyecto" %}</a></p>
+
+    </div>
+</div>
+{% endblock %}

@@ -1238,3 +1238,39 @@ msgstr "Vous souhaitez parler à une personne ? Dites-le à l'assistant, il pré
 #: nuevo (arreglos rápidos)
 msgid "¿Prefieres WhatsApp?"
 msgstr "Vous préférez WhatsApp ?"
+
+#: nuevo (arreglos rápidos)
+msgid "Webs y servidores"
+msgstr "Sites web et serveurs"
+
+#: nuevo (arreglos rápidos)
+msgid "Ver software a medida"
+msgstr "Voir les logiciels sur mesure"
+
+#: nuevo (arreglos rápidos)
+msgid "Trazabilidad forestal, gestión y modernización de sistemas para empresas"
+msgstr "Traçabilité forestière, gestion et modernisation de systèmes pour les entreprises"
+
+#: nuevo (arreglos rápidos)
+msgid "Trazabilidad forestal y EUDR"
+msgstr "Traçabilité forestière et RDUE"
+
+#: nuevo (arreglos rápidos)
+msgid "Software a medida con Django: trazabilidad forestal GPS y EUDR, gestión de combustible (FuelAxFlow) y modernización de sistemas antiguos. aXXyss Soluciones, Torrent (Valencia)."
+msgstr "Logiciels sur mesure avec Django : traçabilité forestière GPS et RDUE, gestion du carburant (FuelAxFlow) et modernisation de systèmes anciens. aXXyss Soluciones, Torrent (Valence)."
+
+#: nuevo (arreglos rápidos)
+msgid "Desarrollo software de trazabilidad y gestión para la industria maderera en África central: seguimiento <b>GPS por tronco</b>, de la parcela al aserradero y a la exportación. Sistemas en explotación continua en la República del Congo desde 2006 y en Camerún desde 2013."
+msgstr "Je développe des logiciels de traçabilité et de gestion pour l'industrie du bois en Afrique centrale : suivi <b>GPS par grume</b>, de la parcelle à la scierie et à l'exportation. Systèmes en exploitation continue en République du Congo depuis 2006 et au Cameroun depuis 2013."
+
+#: nuevo (arreglos rápidos)
+msgid "El reglamento europeo contra la deforestación (EUDR) exige geolocalizar la parcela de origen y presentar una declaración de diligencia debida por cada lote. Se aplica desde el <b>30 de diciembre de 2026</b> a medianas y grandes empresas, y desde el <b>30 de junio de 2027</b> a micro y pequeñas empresas. También preparo la información para la certificación OLB."
+msgstr "Le règlement européen contre la déforestation (RDUE) impose de géolocaliser la parcelle d'origine et de présenter une déclaration de diligence raisonnée pour chaque lot. Il s'applique depuis le <b>30 décembre 2026</b> aux moyennes et grandes entreprises, et depuis le <b>30 juin 2027</b> aux micro et petites entreprises. Je prépare aussi les informations pour la certification OLB."
+
+#: nuevo (arreglos rápidos)
+msgid "Gestión de combustible para el sector forestal, la construcción, la minería y el transporte, con instalación local y sin dependencia de internet. Actualmente en despliegue piloto en Congo y Camerún."
+msgstr "Gestion du carburant pour le secteur forestier, la construction, les mines et le transport, avec installation locale et sans dépendance à internet. Actuellement en déploiement pilote au Congo et au Cameroun."
+
+#: nuevo (arreglos rápidos)
+msgid "Conocer FuelAxFlow"
+msgstr "Découvrir FuelAxFlow"

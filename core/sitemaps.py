@@ -13,7 +13,7 @@ class StaticViewSitemap(Sitemap):
             'contact:contact',
             'demos',
             'servicios',
-            'infraestructura',
+            'software',
             'fuelaxflow',
             'blog:post_list',
             'portfolio:project_list',

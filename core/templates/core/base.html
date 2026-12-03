@@ -135,18 +135,20 @@
                   </a>
                 </li>
                 <li class="nav-item ms-lg-auto nav-dropdown">
-                  <a class="nav-link px-lg-3 py-3 py-lg-4" href="{% url 'servicios' %}">
-                    <p class="d-inline text-sm z-index-1 font-weight-semibold">{% trans "Servicios" %}</p>
+                  <a class="nav-link px-lg-3 py-3 py-lg-4" href="{% url 'software' %}">
+                    <p class="d-inline text-sm z-index-1 font-weight-semibold">{% trans "Software a medida" %}</p>
                   </a>
                   <ul class="nav-dropdown-menu">
-                    <li><a href="{% url 'infraestructura' %}">{% trans "Infraestructura" %}</a></li>
-                    <li><a href="{% url 'demos' %}">{% trans "Demos" %}</a></li>
+                    <li><a href="{% url 'fuelaxflow' %}">FuelAxFlow</a></li>
                   </ul>
                 </li>
-                <li class="nav-item ms-lg-auto">
-                  <a class="nav-link px-lg-3 py-3 py-lg-4" href="{% url 'fuelaxflow' %}">
-                    <p class="d-inline text-sm z-index-1 font-weight-semibold">FuelAxFlow</p>
+                <li class="nav-item ms-lg-auto nav-dropdown">
+                  <a class="nav-link px-lg-3 py-3 py-lg-4" href="{% url 'servicios' %}">
+                    <p class="d-inline text-sm z-index-1 font-weight-semibold">{% trans "Webs y servidores" %}</p>
                   </a>
+                  <ul class="nav-dropdown-menu">
+                    <li><a href="{% url 'demos' %}">{% trans "Demos" %}</a></li>
+                  </ul>
                 </li>
                 <li class="nav-item ms-lg-auto">
                   <a class="nav-link px-lg-3 py-3 py-lg-4" href="{% url 'portfolio:project_list' %}">
@@ -275,13 +277,13 @@
               <a class="nav-link" href="{% url 'about' %}">› {% trans "Sobre mí" %}</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="{% url 'servicios' %}">› {% trans "Servicios" %}</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="{% url 'infraestructura' %}">› {% trans "Infraestructura" %}</a>
+              <a class="nav-link" href="{% url 'software' %}">› {% trans "Software a medida" %}</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="{% url 'fuelaxflow' %}">› FuelAxFlow</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="{% url 'servicios' %}">› {% trans "Webs y servidores" %}</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="{% url 'demos' %}">› {% trans "Demos" %}</a>

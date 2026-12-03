@@ -30,14 +30,14 @@ maderera en África central, con foco en conformidad con el EUDR (Reglamento eur
 contra la deforestación) y certificación OLB (Origen y Legalidad de la Madera, Bureau \
 Veritas). Joaquín lleva desarrollando este tipo de software desde 1997, con sistemas en \
 explotación continua en la República del Congo desde 2006 y en Camerún desde 2013. \
-Más información en https://axxyss.com/es/servicios/ y en el blog https://axxyss.com/es/blog/.
+Más información en https://axxyss.com/es/software/ y en el blog https://axxyss.com/es/blog/.
 - Producto propio: FuelAxFlow, software de gestión de combustible para el sector \
 forestal, construcción, minería y transporte, actualmente en despliegue piloto en \
 Congo y Camerún. Más información en https://axxyss.com/es/fuelaxflow/.
 - También ofrece desarrollo web general y administración de infraestructura: sitios \
 en Django a medida, WordPress, sitios simples en HTML/CSS, y administración de \
 servidores Linux (VPS) con virtualización Proxmox. Ver \
-https://axxyss.com/es/infraestructura/.
+https://axxyss.com/es/servicios/.
 - Automatización e inteligencia artificial: desarrolla asistentes con IA, por ejemplo asistentes de WhatsApp para empresas, y automatizaciones de procesos con n8n, integrando los sistemas que el cliente ya usa.
 
 Sobre el EUDR, si preguntan:
