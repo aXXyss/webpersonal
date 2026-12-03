@@ -46,6 +46,44 @@
 
 {% block content %}
 
+{# ==================== 1b. ÁREAS: tres públicos ==================== #}
+<div class="row row-cols-1 row-cols-md-3 g-4 mb-5">
+
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body p-4 d-flex flex-column">
+                <span class="small fw-semibold text-uppercase" style="color:#1F5C46; letter-spacing:0.06em;">{% trans "Industria forestal y gestión" %}</span>
+                <h2 class="h4 mt-2">{% trans "Software a medida" %}</h2>
+                <p class="text-muted">{% trans "Trazabilidad GPS por tronco y EUDR, control de combustible y modernización de sistemas antiguos." %}</p>
+                <a class="fw-semibold mt-auto" href="#eudr">{% trans "Ver trazabilidad forestal" %} →</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body p-4 d-flex flex-column">
+                <span class="small fw-semibold text-uppercase" style="color:#1F5C46; letter-spacing:0.06em;">{% trans "Pymes y empresas" %}</span>
+                <h2 class="h4 mt-2">{% trans "Webs, hosting y servidores" %}</h2>
+                <p class="text-muted">{% trans "WordPress y Django, mantenimiento mensual, servidores Linux, copias de seguridad y monitorización." %}</p>
+                <a class="fw-semibold mt-auto" href="{% url 'servicios' %}">{% trans "Ver servicios" %} →</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0" style="outline: 2px solid #9A4F1F;">
+            <div class="card-body p-4 d-flex flex-column">
+                <span class="small fw-semibold text-uppercase" style="color:#9A4F1F; letter-spacing:0.06em;">{% trans "Asesorías y despachos · Nuevo" %}</span>
+                <h2 class="h4 mt-2">{% trans "IA y automatización" %}</h2>
+                <p class="text-muted">{% trans "Asistente de WhatsApp y de telefonía que atiende, informa y pasa llamadas. Los textos los edita su equipo." %}</p>
+                <a class="fw-semibold mt-auto" style="color:#9A4F1F;" href="{% url 'contact:contact' %}">{% trans "Hablemos de su despacho" %} →</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
 {# ==================== 2. URGENCIA — EUDR ==================== #}
 <div class="row justify-content-center mb-5" id="eudr">
     <div class="col-lg-10">

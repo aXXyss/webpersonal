@@ -1154,3 +1154,51 @@ msgstr "Since 1997 I design, build and maintain my clients' systems: from a fore
 #: nuevo (arreglos rápidos)
 msgid "Ver trazabilidad forestal y EUDR"
 msgstr "See forestry traceability and EUDR"
+
+#: nuevo (arreglos rápidos)
+msgid "Industria forestal y gestión"
+msgstr "Forestry industry and management"
+
+#: nuevo (arreglos rápidos)
+msgid "Software a medida"
+msgstr "Custom software"
+
+#: nuevo (arreglos rápidos)
+msgid "Trazabilidad GPS por tronco y EUDR, control de combustible y modernización de sistemas antiguos."
+msgstr "Per-log GPS traceability and EUDR, fuel control and modernisation of legacy systems."
+
+#: nuevo (arreglos rápidos)
+msgid "Ver trazabilidad forestal"
+msgstr "See forestry traceability"
+
+#: nuevo (arreglos rápidos)
+msgid "Pymes y empresas"
+msgstr "Small and medium businesses"
+
+#: nuevo (arreglos rápidos)
+msgid "Webs, hosting y servidores"
+msgstr "Websites, hosting and servers"
+
+#: nuevo (arreglos rápidos)
+msgid "WordPress y Django, mantenimiento mensual, servidores Linux, copias de seguridad y monitorización."
+msgstr "WordPress and Django, monthly maintenance, Linux servers, backups and monitoring."
+
+#: nuevo (arreglos rápidos)
+msgid "Ver servicios"
+msgstr "See services"
+
+#: nuevo (arreglos rápidos)
+msgid "Asesorías y despachos · Nuevo"
+msgstr "Advisory firms · New"
+
+#: nuevo (arreglos rápidos)
+msgid "IA y automatización"
+msgstr "AI and automation"
+
+#: nuevo (arreglos rápidos)
+msgid "Asistente de WhatsApp y de telefonía que atiende, informa y pasa llamadas. Los textos los edita su equipo."
+msgstr "WhatsApp and phone assistant that answers, informs and transfers calls. Your team edits the texts."
+
+#: nuevo (arreglos rápidos)
+msgid "Hablemos de su despacho"
+msgstr "Let's talk about your firm"

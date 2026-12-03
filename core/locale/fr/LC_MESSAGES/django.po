@@ -1180,3 +1180,51 @@ msgstr "Depuis 1997, je conçois, construis et maintiens les systèmes de mes cl
 #: nuevo (arreglos rápidos)
 msgid "Ver trazabilidad forestal y EUDR"
 msgstr "Voir la traçabilité forestière et la RDUE"
+
+#: nuevo (arreglos rápidos)
+msgid "Industria forestal y gestión"
+msgstr "Industrie forestière et gestion"
+
+#: nuevo (arreglos rápidos)
+msgid "Software a medida"
+msgstr "Logiciels sur mesure"
+
+#: nuevo (arreglos rápidos)
+msgid "Trazabilidad GPS por tronco y EUDR, control de combustible y modernización de sistemas antiguos."
+msgstr "Traçabilité GPS par grume et RDUE, contrôle du carburant et modernisation des systèmes anciens."
+
+#: nuevo (arreglos rápidos)
+msgid "Ver trazabilidad forestal"
+msgstr "Voir la traçabilité forestière"
+
+#: nuevo (arreglos rápidos)
+msgid "Pymes y empresas"
+msgstr "PME et entreprises"
+
+#: nuevo (arreglos rápidos)
+msgid "Webs, hosting y servidores"
+msgstr "Sites web, hébergement et serveurs"
+
+#: nuevo (arreglos rápidos)
+msgid "WordPress y Django, mantenimiento mensual, servidores Linux, copias de seguridad y monitorización."
+msgstr "WordPress et Django, maintenance mensuelle, serveurs Linux, sauvegardes et supervision."
+
+#: nuevo (arreglos rápidos)
+msgid "Ver servicios"
+msgstr "Voir les services"
+
+#: nuevo (arreglos rápidos)
+msgid "Asesorías y despachos · Nuevo"
+msgstr "Cabinets de conseil · Nouveau"
+
+#: nuevo (arreglos rápidos)
+msgid "IA y automatización"
+msgstr "IA et automatisation"
+
+#: nuevo (arreglos rápidos)
+msgid "Asistente de WhatsApp y de telefonía que atiende, informa y pasa llamadas. Los textos los edita su equipo."
+msgstr "Assistant WhatsApp et téléphonique qui répond, informe et transfère les appels. Votre équipe modifie les textes."
+
+#: nuevo (arreglos rápidos)
+msgid "Hablemos de su despacho"
+msgstr "Parlons de votre cabinet"
