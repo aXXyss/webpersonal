@@ -582,19 +582,22 @@
     }
 
     var turnstileRequested = false;
+    function renderChatTurnstile() {
+      turnstile.render('#helpWidgetTurnstile', {
+        sitekey: turnstileBox.getAttribute('data-sitekey'),
+        callback: window.onHelpWidgetVerified,
+        theme: 'light'
+      });
+    }
     function loadTurnstile() {
       if (turnstileRequested) return;
       turnstileRequested = true;
+      // En la página de contacto el script ya está cargado: no cargarlo dos veces
+      if (window.turnstile) { renderChatTurnstile(); return; }
       var s = document.createElement('script');
       s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
       s.async = true;
-      s.onload = function () {
-        turnstile.render('#helpWidgetTurnstile', {
-          sitekey: turnstileBox.getAttribute('data-sitekey'),
-          callback: window.onHelpWidgetVerified,
-          theme: 'light'
-        });
-      };
+      s.onload = renderChatTurnstile;
       s.onerror = function () { showTurnstileError(); };
       document.head.appendChild(s);
     }
