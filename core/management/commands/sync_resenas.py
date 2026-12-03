@@ -35,29 +35,50 @@ class Command(BaseCommand):
             if rev.get("text", {}).get("text")
         ]
 
-        creadas, actualizadas = 0, 0
+        creadas, actualizadas, borradas = 0, 0, 0
 
         for i, rev in enumerate(google_reviews):
             autor = rev.get("authorAttribution", {}).get("displayName", "")
-            texto = rev.get("text", {}).get("text", "")
+            # Con languageCode=es, "text" llega traducido al español cuando la reseña
+            # está en otro idioma. Guardamos el texto original (el que escribió el
+            # cliente) y usamos "text" solo si Google no envía "originalText".
+            texto = (
+                rev.get("originalText", {}).get("text")
+                or rev.get("text", {}).get("text", "")
+            )
             rating = rev.get("rating", 5)
             foto_url = rev.get("authorAttribution", {}).get("photoUri", "")
             fecha_relativa = rev.get("relativePublishTimeDescription", "")
 
-            obj, created = Resena.objects.update_or_create(
-                autor=autor,
-                texto=texto,
-                defaults={
-                    "rating": rating,
-                    "foto_url": foto_url,
-                    "fecha_relativa": fecha_relativa,
-                    "orden": i,
-                }
-            )
-            creadas += 1 if created else 0
-            actualizadas += 0 if created else 1
+            # Clave estable: un autor tiene una sola reseña por lugar en Google.
+            # Antes la clave incluía el texto, y si Google devolvía el mismo texto
+            # en otro idioma se creaba una fila duplicada.
+            existentes = list(Resena.objects.filter(autor=autor).order_by("-id"))
+            if existentes:
+                obj = existentes[0]
+                for duplicada in existentes[1:]:
+                    duplicada.delete()
+                    borradas += 1
+                obj.texto = texto
+                obj.rating = rating
+                obj.foto_url = foto_url
+                obj.fecha_relativa = fecha_relativa
+                obj.orden = i
+                obj.save()
+                actualizadas += 1
+            else:
+                Resena.objects.create(
+                    autor=autor,
+                    texto=texto,
+                    rating=rating,
+                    foto_url=foto_url,
+                    fecha_relativa=fecha_relativa,
+                    orden=i,
+                )
+                creadas += 1
 
         self.stdout.write(self.style.SUCCESS(
-            f"Sync completada: {creadas} reseñas nuevas, {actualizadas} actualizadas. "
+            f"Sync completada: {creadas} reseñas nuevas, {actualizadas} actualizadas, "
+            f"{borradas} duplicadas eliminadas. "
             f"Rating: {config.rating}/5 ({config.total} totales)."
         ))
