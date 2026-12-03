@@ -275,6 +275,7 @@ TURNSTILE_SITE_KEY = env('TURNSTILE_SITE_KEY')
 
 # Email público que se muestra en la página de contacto (opcional: si no se define, no se muestra)
 CONTACT_EMAIL = env('CONTACT_EMAIL', default='')
+HUMAN_WHATSAPP_URL = env('HUMAN_WHATSAPP_URL', default='https://wa.me/34641424864')
 TURNSTILE_SECRET_KEY = env('TURNSTILE_SECRET_KEY')
 
 

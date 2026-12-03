@@ -1202,3 +1202,11 @@ msgstr "WhatsApp and phone assistant that answers, informs and transfers calls. 
 #: nuevo (arreglos rápidos)
 msgid "Hablemos de su despacho"
 msgstr "Let's talk about your firm"
+
+#: nuevo (arreglos rápidos)
+msgid "¿Quieres hablar con una persona? Díselo al asistente y avisará al equipo."
+msgstr "Want to talk to a person? Tell the assistant and it will notify the team."
+
+#: nuevo (arreglos rápidos)
+msgid "¿Prefieres WhatsApp?"
+msgstr "Prefer WhatsApp?"

@@ -1228,3 +1228,11 @@ msgstr "Assistant WhatsApp et téléphonique qui répond, informe et transfère 
 #: nuevo (arreglos rápidos)
 msgid "Hablemos de su despacho"
 msgstr "Parlons de votre cabinet"
+
+#: nuevo (arreglos rápidos)
+msgid "¿Quieres hablar con una persona? Díselo al asistente y avisará al equipo."
+msgstr "Vous souhaitez parler à une personne ? Dites-le à l'assistant, il préviendra l'équipe."
+
+#: nuevo (arreglos rápidos)
+msgid "¿Prefieres WhatsApp?"
+msgstr "Vous préférez WhatsApp ?"
