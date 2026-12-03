@@ -270,3 +270,11 @@ msgid ""
 msgstr ""
 "<strong>Additional Information</strong><br />More information in the <a "
 "href=\"/page/1/privacy-policy/\">Privacy Policy</a>\" section of our website."
+
+#: nuevo (arreglos rápidos)
+msgid "IA y automatización (WhatsApp, telefonía, citas)"
+msgstr "AI and automation (WhatsApp, telephony, appointments)"
+
+#: nuevo (arreglos rápidos)
+msgid "O escríbame directamente a"
+msgstr "Or write to me directly at"

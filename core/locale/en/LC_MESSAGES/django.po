@@ -1130,3 +1130,27 @@ msgid ""
 "Hero impactante, programas con precios, sección entrenador y formulario de "
 "contacto."
 msgstr "Bold hero, programs with prices, trainer section and contact form."
+
+#: nuevo (arreglos rápidos)
+msgid "Software, web y automatización con IA"
+msgstr "Software, web and AI automation"
+
+#: nuevo (arreglos rápidos)
+msgid "Software a medida, webs, servidores y asistentes de IA para empresas. Trazabilidad forestal EUDR y automatización de WhatsApp y teléfono para asesorías. Desde 1997."
+msgstr "Custom software, websites, servers and AI assistants for businesses. EUDR forestry traceability and WhatsApp and phone automation for advisory firms. Since 1997."
+
+#: nuevo (arreglos rápidos)
+msgid "Software, web y automatización con IA para empresas"
+msgstr "Software, web and AI automation for businesses"
+
+#: nuevo (arreglos rápidos)
+msgid "Software a medida · Webs y servidores · Asistentes de IA para asesorías"
+msgstr "Custom software · Websites and servers · AI assistants for advisory firms"
+
+#: nuevo (arreglos rápidos)
+msgid "Desde 1997 diseño, construyo y mantengo los sistemas de mis clientes: de una concesión forestal en África a un despacho en Valencia."
+msgstr "Since 1997 I design, build and maintain my clients' systems: from a forestry concession in Africa to a firm in Valencia."
+
+#: nuevo (arreglos rápidos)
+msgid "Ver trazabilidad forestal y EUDR"
+msgstr "See forestry traceability and EUDR"

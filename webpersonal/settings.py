@@ -110,6 +110,7 @@ TEMPLATES = [
                 'social.processors.ctx_dict',
                 'django.template.context_processors.i18n', 
                 'core.context_processors.turnstile_site_key',        
+                'core.context_processors.contact_email',
             ],
         },
     },
@@ -271,6 +272,9 @@ DEFAULT_FROM_EMAIL = env('ENV_DEFAULT_FROM_EMAIL')
 
 
 TURNSTILE_SITE_KEY = env('TURNSTILE_SITE_KEY') 
+
+# Email público que se muestra en la página de contacto (opcional: si no se define, no se muestra)
+CONTACT_EMAIL = env('CONTACT_EMAIL', default='')
 TURNSTILE_SECRET_KEY = env('TURNSTILE_SECRET_KEY')
 
 

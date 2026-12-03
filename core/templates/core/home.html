@@ -1,10 +1,10 @@
 {% extends 'core/base.html' %}
 {% load i18n %}
 
-{% block title %}{% trans "Software de Gestión y Trazabilidad Forestal" %}{% endblock %}
+{% block title %}{% trans "Software, web y automatización con IA" %}{% endblock %}
 
 {% block meta_description %}
-    {% trans "Software de gestión y trazabilidad forestal: GPS por tronco, de la prospección al embarque. Conformidad EUDR. En producción desde 1997 en concesiones certificadas OLB de República del Congo y Camerún." %}
+    {% trans "Software a medida, webs, servidores y asistentes de IA para empresas. Trazabilidad forestal EUDR y automatización de WhatsApp y teléfono para asesorías. Desde 1997." %}
 {% endblock %}
 
 {% block background %}{% load static %}{% static 'core/img/home-bg.jpg' %}{% endblock %}
@@ -27,15 +27,18 @@
 {# ==================== 1. HÉROE ==================== #}
 {% block headers %}
 <h1 class="text-white font-weight-black home-hero-title">
-    {% trans "Trazabilidad forestal, del bosque al embarque" %}
+    {% trans "Software, web y automatización con IA para empresas" %}
 </h1>
 <p class="lead text-white mt-3">
-    {% trans "Suite de gestión para la industria forestal · Trazabilidad GPS por tronco · Conformidad EUDR" %}<br>
-    <small class="opacity-8">{% trans "Desarrollando software forestal desde 1997 · En producción en concesiones certificadas OLB de República del Congo y Camerún" %}</small>
+    {% trans "Software a medida · Webs y servidores · Asistentes de IA para asesorías" %}<br>
+    <small class="opacity-8">{% trans "Desde 1997 diseño, construyo y mantengo los sistemas de mis clientes: de una concesión forestal en África a un despacho en Valencia." %}</small>
 </p>
 <p class="mt-4">
     <a class="btn btn-lg btn-cta shadow-lg mt-2" href="{% url 'contact:contact' %}">
-        {% trans "Hablemos de su trazabilidad EUDR" %}
+        {% trans "Hablemos de su proyecto" %}
+    </a>
+    <a class="btn btn-lg btn-outline-white mt-2 ms-2" href="#eudr">
+        {% trans "Ver trazabilidad forestal y EUDR" %}
     </a>
 </p>
 {% endblock %}
@@ -44,7 +47,7 @@
 {% block content %}
 
 {# ==================== 2. URGENCIA — EUDR ==================== #}
-<div class="row justify-content-center mb-5">
+<div class="row justify-content-center mb-5" id="eudr">
     <div class="col-lg-10">
         <div class="card shadow-lg border-0">
             <div class="card-body p-4 p-lg-5">

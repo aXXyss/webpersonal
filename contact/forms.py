@@ -60,6 +60,7 @@ class ContactForm(forms.Form):
             ('gestion', _("Software de gestión a medida")),
             ('web', _("Sitio web o tienda online")),
             ('infra', _("Servidores e infraestructura")),
+            ('ia', _("IA y automatización (WhatsApp, telefonía, citas)")),
             ('otro', _("Otro")),
         ],
         widget=forms.Select(attrs={'class': 'form-control'})

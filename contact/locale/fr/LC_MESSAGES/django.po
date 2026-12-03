@@ -277,6 +277,14 @@ msgstr ""
 "dans la section \"<a href=\"/page/1/privacy-policy/\">Politique de "
 "confidentialité</a>\" de notre site Web."
 
+#: nuevo (arreglos rápidos)
+msgid "IA y automatización (WhatsApp, telefonía, citas)"
+msgstr "IA et automatisation (WhatsApp, téléphonie, rendez-vous)"
+
+#: nuevo (arreglos rápidos)
+msgid "O escríbame directamente a"
+msgstr "Ou écrivez-moi directement à"
+
 #~ msgid "<strong>Información de interés</strong><br />"
 #~ msgstr "<strong>Informations d'intérêt</strong><br />"
 

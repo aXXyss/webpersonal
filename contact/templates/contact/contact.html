@@ -31,6 +31,9 @@
 
         <div class="col-lg-8 mx-auto">
           <h2 class="text-center">{% trans "Formulario de contacto" %}</h2>
+          {% if CONTACT_EMAIL %}
+          <p class="text-center">{% trans "O escríbame directamente a" %} <a href="mailto:{{ CONTACT_EMAIL }}">{{ CONTACT_EMAIL }}</a></p>
+          {% endif %}
 
           <form action="" method="POST" id="contactForm">
             {% csrf_token %}
