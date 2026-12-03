@@ -245,12 +245,13 @@
 }
 
 .help-widget-panel__action--demo {
-  background: linear-gradient(135deg, #7c4dff, #536dfe);
+  background-color: #25D366; /* verde oficial de WhatsApp */
   color: #fff;
 }
 
 .help-widget-panel__action--demo:hover {
-  filter: brightness(1.05);
+  background-color: #1EBE5B;
+  color: #fff;
 }
 
 .help-widget-demo__note {
