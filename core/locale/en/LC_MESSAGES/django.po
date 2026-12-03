@@ -1276,3 +1276,15 @@ msgstr "Hosting and maintenance"
 #: nuevo (arreglos rápidos)
 msgid "Me ocupo del alojamiento de su web o aplicación. Elijo con usted el proveedor y el plan que mejor encajan (hosting compartido, VPS o servidor dedicado) sin atarle a un único proveedor, y me encargo de la puesta en marcha, el dominio y el correo, las copias de seguridad y las actualizaciones de seguridad."
 msgstr "I take care of hosting your website or application. Together we choose the provider and plan that fit best (shared hosting, VPS or dedicated server) without tying you to a single provider, and I handle the setup, domain and email, backups and security updates."
+
+#: nuevo (arreglos rápidos)
+msgid "Joaquin Denis: software de gestión y trazabilidad forestal. Más de 35 años programando, casi 30 entre Costa de Marfil, Camerún y Congo. Django, Python y Linux."
+msgstr "Joaquin Denis: forestry management and traceability software. Over 35 years of programming, nearly 30 across Ivory Coast, Cameroon and Congo. Django, Python and Linux."
+
+#: nuevo (arreglos rápidos)
+msgid "Más de treinta y cinco años programando"
+msgstr "Over thirty-five years of programming"
+
+#: nuevo (arreglos rápidos)
+msgid "Nací en Suiza, donde estudié delineación industrial y trabajé en varias empresas, primero como delineante y, desde 1991, como programador de COBOL en mainframes Bull DPS 7. Esa base técnica, del dibujo industrial al código, es la que llevé a Costa de Marfil."
+msgstr "I was born in Switzerland, where I trained as an industrial draftsman and worked for several companies, first as a draftsman and, from 1991, as a COBOL programmer on Bull DPS 7 mainframes. That technical foundation, from industrial drawing to code, is what I took with me to Ivory Coast."
