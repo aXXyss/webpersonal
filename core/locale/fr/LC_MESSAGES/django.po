@@ -1312,5 +1312,5 @@ msgid "Más de treinta y cinco años programando"
 msgstr "Plus de trente-cinq ans de programmation"
 
 #: nuevo (arreglos rápidos)
-msgid "Nací en Suiza, donde estudié delineación industrial y trabajé en varias empresas, primero como delineante y, desde 1991, como programador de COBOL en mainframes Bull DPS 7. Esa base técnica, del dibujo industrial al código, es la que llevé a Costa de Marfil."
-msgstr "Je suis né en Suisse, où j'ai suivi une formation de dessinateur industriel et travaillé dans plusieurs entreprises, d'abord comme dessinateur puis, dès 1991, comme programmeur COBOL sur mainframes Bull DPS 7. Cette base technique, du dessin industriel au code, est celle que j'ai emportée en Côte d'Ivoire."
+msgid "Nací en <b>Suiza</b>, donde estudié delineación industrial y trabajé en varias empresas, primero como delineante y, desde 1991, como programador de COBOL en mainframes Bull DPS 7. Esa base técnica, del dibujo industrial al código, es la que llevé a Costa de Marfil."
+msgstr "Je suis né en <b>Suisse</b>, où j'ai suivi une formation de dessinateur industriel et travaillé dans plusieurs entreprises, d'abord comme dessinateur puis, dès 1991, comme programmeur COBOL sur mainframes Bull DPS 7. Cette base technique, du dessin industriel au code, est celle que j'ai emportée en Côte d'Ivoire."
