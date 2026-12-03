@@ -1162,16 +1162,16 @@ msgid "Software, web y automatización con IA"
 msgstr "Logiciels, web et automatisation par IA"
 
 #: nuevo (arreglos rápidos)
-msgid "Software a medida, webs, servidores y asistentes de IA para empresas. Trazabilidad forestal EUDR y automatización de WhatsApp y teléfono para asesorías. Desde 1997."
-msgstr "Logiciels sur mesure, sites web, serveurs et assistants IA pour les entreprises. Traçabilité forestière RDUE et automatisation de WhatsApp et du téléphone pour les cabinets de conseil. Depuis 1997."
+msgid "Software a medida, webs, servidores y asistentes de IA para empresas. Trazabilidad forestal EUDR y automatización de WhatsApp y teléfono con IA. Desde 1997."
+msgstr "Logiciels sur mesure, sites web, serveurs et assistants IA pour les entreprises. Traçabilité forestière RDUE et automatisation de WhatsApp et du téléphone par IA. Depuis 1997."
 
 #: nuevo (arreglos rápidos)
 msgid "Software, web y automatización con IA para empresas"
 msgstr "Logiciels, web et automatisation par IA pour les entreprises"
 
 #: nuevo (arreglos rápidos)
-msgid "Software a medida · Webs y servidores · Asistentes de IA para asesorías"
-msgstr "Logiciels sur mesure · Sites web et serveurs · Assistants IA pour cabinets de conseil"
+msgid "Software a medida · Webs y servidores · Asistentes de IA y automatización"
+msgstr "Logiciels sur mesure · Sites web et serveurs · Assistants IA et automatisation"
 
 #: nuevo (arreglos rápidos)
 msgid "Desde 1997 diseño, construyo y mantengo los sistemas de mis clientes: de una concesión forestal en África a un despacho en Valencia."
