@@ -61,8 +61,8 @@
   "name": "aXXyss Soluciones",
   "image": "https://axxyss.com{% static 'core/img/logo.png' %}",
   "url": "https://axxyss.com",
-  "telephone": "+34641424864",
-  "address": {
+{% if CONTACT_EMAIL %}  "email": "{{ CONTACT_EMAIL }}",
+{% endif %}  "address": {
     "@type": "PostalAddress",
     "addressLocality": "Torrent",
     "addressRegion": "Valencia",

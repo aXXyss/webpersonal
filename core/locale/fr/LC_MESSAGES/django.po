@@ -1085,17 +1085,19 @@ msgstr ""
 "Debian, nginx, MariaDB et des environnements virtualisés."
 
 #: templates/core/servicios.html:36
-msgid "¿Quiere ver ejemplos?"
-msgstr "Vous voulez voir des exemples ?"
+msgid "¿Quiere ver ejemplos de webs?"
+msgstr "Vous voulez voir des exemples de sites web ?"
 
 #: templates/core/servicios.html:38
 #, python-format
 msgid ""
-"En la sección de <a href=\"%(demos_url)s\">demos</a> hay sitios de "
-"demostración navegables para distintos tipos de negocio."
+"En la sección de <a href=\"%(demos_url)s\">demos</a> hay webs de "
+"demostración navegables para distintos tipos de negocio. Mis trabajos para "
+"clientes están en el <a href=\"%(portfolio_url)s\">portafolio</a>."
 msgstr ""
-"La section <a href=\"%(demos_url)s\">démos</a> propose des sites de "
-"démonstration navigables pour différents types d'entreprises."
+"La section <a href=\"%(demos_url)s\">démos</a> propose des sites web de "
+"démonstration navigables pour différents types d'entreprises. Mes "
+"réalisations pour mes clients sont dans le <a href=\"%(portfolio_url)s\">portfolio</a>."
 
 #: views.py:29
 msgid "Fontanería"

@@ -1061,17 +1061,19 @@ msgstr ""
 "MariaDB and virtualized environments."
 
 #: templates/core/servicios.html:36
-msgid "¿Quiere ver ejemplos?"
-msgstr "Want to see examples?"
+msgid "¿Quiere ver ejemplos de webs?"
+msgstr "Want to see website examples?"
 
 #: templates/core/servicios.html:38
 #, python-format
 msgid ""
-"En la sección de <a href=\"%(demos_url)s\">demos</a> hay sitios de "
-"demostración navegables para distintos tipos de negocio."
+"En la sección de <a href=\"%(demos_url)s\">demos</a> hay webs de "
+"demostración navegables para distintos tipos de negocio. Mis trabajos para "
+"clientes están en el <a href=\"%(portfolio_url)s\">portafolio</a>."
 msgstr ""
-"The <a href=\"%(demos_url)s\">demos</a> section has browsable showcase "
-"sites for different types of businesses."
+"The <a href=\"%(demos_url)s\">demos</a> section has browsable demo websites "
+"for different types of businesses. My client work is in the <a "
+"href=\"%(portfolio_url)s\">portfolio</a>."
 
 #: views.py:29
 msgid "Fontanería"
