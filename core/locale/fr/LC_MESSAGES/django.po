@@ -1274,3 +1274,31 @@ msgstr "Gestion du carburant pour le secteur forestier, la construction, les min
 #: nuevo (arreglos rápidos)
 msgid "Conocer FuelAxFlow"
 msgstr "Découvrir FuelAxFlow"
+
+#: nuevo (arreglos rápidos)
+msgid "Software a medida y trazabilidad forestal"
+msgstr "Logiciels sur mesure et traçabilité forestière"
+
+#: nuevo (arreglos rápidos)
+msgid "Webs, hosting y servidores Linux"
+msgstr "Sites web, hébergement et serveurs Linux"
+
+#: nuevo (arreglos rápidos)
+msgid "Software a medida con Django: trazabilidad forestal GPS y EUDR, gestión de combustible (FuelAxFlow) y modernización de sistemas antiguos."
+msgstr "Logiciels sur mesure avec Django : traçabilité forestière GPS et RDUE, gestion du carburant (FuelAxFlow) et modernisation de systèmes anciens."
+
+#: nuevo (arreglos rápidos)
+msgid "Joaquin Denis: software de gestión y trazabilidad para la industria forestal. Más de 25 años entre Costa de Marfil, Camerún y Congo. Django, Python y Linux."
+msgstr "Joaquin Denis : logiciels de gestion et de traçabilité pour l'industrie forestière. Plus de 25 ans entre Côte d'Ivoire, Cameroun et Congo. Django, Python et Linux."
+
+#: nuevo (arreglos rápidos)
+msgid "FuelAxFlow: gestión de carburante para forestal, obra pública, minería y transporte. Multi-depósito, instalación local, sin depender de internet."
+msgstr "FuelAxFlow : gestion du carburant pour la forêt, les travaux publics, les mines et le transport. Multi-dépôts, installation locale, sans dépendance à internet."
+
+#: nuevo (arreglos rápidos)
+msgid "Hosting y mantenimiento"
+msgstr "Hébergement et maintenance"
+
+#: nuevo (arreglos rápidos)
+msgid "Me ocupo del alojamiento de su web o aplicación. Elijo con usted el proveedor y el plan que mejor encajan (hosting compartido, VPS o servidor dedicado) sin atarle a un único proveedor, y me encargo de la puesta en marcha, el dominio y el correo, las copias de seguridad y las actualizaciones de seguridad."
+msgstr "Je m'occupe de l'hébergement de votre site ou application. Nous choisissons ensemble le fournisseur et l'offre qui conviennent (mutualisé, VPS ou serveur dédié), sans vous lier à un seul fournisseur, et je gère la mise en service, le domaine et la messagerie, les sauvegardes et les mises à jour de sécurité."

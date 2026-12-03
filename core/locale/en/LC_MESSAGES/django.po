@@ -1248,3 +1248,31 @@ msgstr "Fuel management for forestry, construction, mining and transport, instal
 #: nuevo (arreglos rápidos)
 msgid "Conocer FuelAxFlow"
 msgstr "Discover FuelAxFlow"
+
+#: nuevo (arreglos rápidos)
+msgid "Software a medida y trazabilidad forestal"
+msgstr "Custom software and forestry traceability"
+
+#: nuevo (arreglos rápidos)
+msgid "Webs, hosting y servidores Linux"
+msgstr "Websites, hosting and Linux servers"
+
+#: nuevo (arreglos rápidos)
+msgid "Software a medida con Django: trazabilidad forestal GPS y EUDR, gestión de combustible (FuelAxFlow) y modernización de sistemas antiguos."
+msgstr "Custom software with Django: GPS forestry traceability and EUDR, fuel management (FuelAxFlow) and legacy-system modernisation."
+
+#: nuevo (arreglos rápidos)
+msgid "Joaquin Denis: software de gestión y trazabilidad para la industria forestal. Más de 25 años entre Costa de Marfil, Camerún y Congo. Django, Python y Linux."
+msgstr "Joaquin Denis: management and traceability software for the forestry industry. Over 25 years across Ivory Coast, Cameroon and Congo. Django, Python and Linux."
+
+#: nuevo (arreglos rápidos)
+msgid "FuelAxFlow: gestión de carburante para forestal, obra pública, minería y transporte. Multi-depósito, instalación local, sin depender de internet."
+msgstr "FuelAxFlow: fuel management for forestry, public works, mining and transport. Multi-depot, on-premises installation, no reliance on the internet."
+
+#: nuevo (arreglos rápidos)
+msgid "Hosting y mantenimiento"
+msgstr "Hosting and maintenance"
+
+#: nuevo (arreglos rápidos)
+msgid "Me ocupo del alojamiento de su web o aplicación. Elijo con usted el proveedor y el plan que mejor encajan (hosting compartido, VPS o servidor dedicado) sin atarle a un único proveedor, y me encargo de la puesta en marcha, el dominio y el correo, las copias de seguridad y las actualizaciones de seguridad."
+msgstr "I take care of hosting your website or application. Together we choose the provider and plan that fit best (shared hosting, VPS or dedicated server) without tying you to a single provider, and I handle the setup, domain and email, backups and security updates."

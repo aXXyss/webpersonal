@@ -2,14 +2,14 @@
 {% load i18n %}
 {% load static %}
 
-{% block title %}{% trans "Webs, hosting y servidores" %}{% endblock %}
+{% block title %}{% trans "Webs, hosting y servidores Linux" %}{% endblock %}
 
 {% block meta_description %}{% blocktrans %}Desarrollo web con Django y WordPress, tiendas online, administración de servidores Linux y consultoría IT. aXXyss Soluciones, Torrent (Valencia).{% endblocktrans %}{% endblock %}
 
-{% block background %}{% static 'core/img/servicios-bg.webp' %}{% endblock %}
+{% block background %}{% static 'core/img/infra-bg.webp' %}{% endblock %}
 
 {% block extra_css %}
-<link rel="preload" as="image" href="{% static 'core/img/servicios-bg.jpg' %}" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="{% static 'core/img/infra-bg.webp' %}" type="image/webp" fetchpriority="high">
 {% endblock %}
 
 {% block headers %}
@@ -26,6 +26,9 @@
 
         <h2>{% trans "Tiendas online y WordPress" %}</h2>
         <p>{% blocktrans %}Desarrollo <b>tiendas online con WordPress y WooCommerce</b>, cuidando la velocidad de carga, la seguridad y el mantenimiento posterior. También asumo la migración y el saneamiento de sitios existentes.{% endblocktrans %}</p>
+
+        <h2 id="hosting">{% trans "Hosting y mantenimiento" %}</h2>
+        <p>{% blocktrans %}Me ocupo del alojamiento de su web o aplicación. Elijo con usted el proveedor y el plan que mejor encajan (hosting compartido, VPS o servidor dedicado) sin atarle a un único proveedor, y me encargo de la puesta en marcha, el dominio y el correo, las copias de seguridad y las actualizaciones de seguridad.{% endblocktrans %}</p>
 
         <h2 id="servidores">{% trans "Servidores e infraestructura" %}</h2>
         <h3 class="h4">{% trans "Administración de sistemas" %}</h3>
