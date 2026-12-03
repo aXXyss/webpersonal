@@ -7,7 +7,9 @@ from .models import Project, ProjectTranslation
 
 class ProjectAdmin(admin.ModelAdmin):
     readonly_fields = ('created', 'updated')  # Creación de una clase para extender el panel de Administración para mostrar por ejemplo las fechas 
-    list_display = ('title',)
+    list_display = ('title', 'area', 'order')
+    list_filter = ('area',)
+    list_editable = ('area', 'order')
 
 class PageTranslationInline(admin.TabularInline):
     model = ProjectTranslation

@@ -59,6 +59,10 @@ msgstr "Voir le projet"
 msgid "No hay proyectos disponibles."
 msgstr "Il n'y a pas de projets disponibles."
 
+#: nuevo (arreglos rápidos)
+msgid "Otros proyectos"
+msgstr "Autres projets"
+
 #~ msgid "Aplicaciones"
 #~ msgstr "Applications"
 

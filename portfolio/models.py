@@ -1,16 +1,27 @@
 from django.db import models
 from django.utils.text import slugify
 from django_ckeditor_5.fields import CKEditor5Field
-from django.urls import reverse 
+from django.urls import reverse
+from django.utils.translation import gettext_lazy as _
 
 
 class Project(models.Model):
+    AREA_SOFTWARE = 'software'
+    AREA_WEB = 'web'
+    AREA_IA = 'ia'
+    AREA_CHOICES = [
+        (AREA_SOFTWARE, _("Software a medida")),
+        (AREA_WEB, _("Webs, hosting y servidores")),
+        (AREA_IA, _("IA y automatización")),
+    ]
+
     title = models.CharField(max_length=200, verbose_name="Título")
     slug = models.SlugField(max_length=200, unique=True, blank=True, null=True, verbose_name="Slug")
     meta_description = models.CharField(max_length=160, blank=True, verbose_name="Meta descripción")
     description = CKEditor5Field(verbose_name="Descripción")
     image = models.ImageField(verbose_name="Imagen", upload_to="projects")
     link = models.URLField(verbose_name="Dirección WEB", null=True, blank=True)
+    area = models.CharField(max_length=10, choices=AREA_CHOICES, blank=True, default='', verbose_name="Área")
     order = models.PositiveIntegerField(default=0, verbose_name="Orden")
     created = models.DateTimeField(auto_now_add=True, verbose_name="Fecha de creación")
     updated = models.DateTimeField(auto_now=True, verbose_name="Fecha de edición")

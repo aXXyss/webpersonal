@@ -60,58 +60,13 @@
 {% block content %}
 <div class="container py-2">
 
-    {% if projects %}
-
-    {% for project in projects %}
-
-        {% if forloop.first %}
-        <!-- PROYECTO DESTACADO -->
-        <div class="card border-0 shadow-sm mb-5 overflow-hidden portfolio-card">
-            <div class="row g-0">
-                <div class="col-lg-6">
-                    {% if project.image %}
-                        <img src="{{ project.image.url }}"
-                             alt="{{ project.translation.title|default:project.title }}"
-                             class="portfolio-featured-img">
-                    {% else %}
-                        <div class="portfolio-featured-img d-flex align-items-center justify-content-center"
-                             style="background: linear-gradient(135deg, #344767, #1a2035);">
-                            <span class="text-white opacity-5" style="font-size: 3rem;">✦</span>
-                        </div>
-                    {% endif %}
-                </div>
-                <div class="col-lg-6 d-flex flex-column justify-content-between p-4 p-lg-5">
-                    <div>
-                        <span class="badge badge-sm mb-3" style="background: #344767; color: #fff; font-size: 10px; letter-spacing: 0.05em;">
-                            {% trans "Proyecto destacado" %}
-                        </span>
-                        <h2 class="h4 font-weight-bold mb-3" style="line-height: 1.4;">
-                            <a href="{% url 'portfolio:project_detail' project.translation.slug|default:project.slug %}"
-                               class="text-dark" style="text-decoration: none;">
-                                {{ project.translation.title|default:project.title }}
-                            </a>
-                        </h2>
-                        <p class="text-muted mb-4" style="font-size: 14px; line-height: 1.7;">
-                            {{ project.translation.description|default:project.description|safe|truncatewords_html:40 }}
-                        </p>
-                    </div>
-                    <div>
-                        <a href="{% url 'portfolio:project_detail' project.translation.slug|default:project.slug %}"
-                           class="btn btn-sm" style="background: #344767; color: #fff; font-size: 12px;">
-                            {% trans "Ver proyecto" %} →
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        {% elif forloop.counter == 2 %}
-        <!-- INICIO GRID SECUNDARIO -->
-        <div class="row g-4 mb-4">
+    {% for grupo in grupos %}
+    <section class="mb-5">
+        {% if grupo.titulo %}
+        <h2 class="h4 font-weight-bold mb-4" style="color: #344767;">{{ grupo.titulo }}</h2>
         {% endif %}
-
-        {% if not forloop.first %}
-        <!-- CARDS SECUNDARIAS -->
+        <div class="row g-4">
+    {% for project in grupo.projects %}
         <div class="col-lg-4 col-md-6">
             <div class="card border-0 shadow-sm portfolio-card">
                 {% if project.image %}
@@ -145,19 +100,12 @@
                 </div>
             </div>
         </div>
-        {% endif %}
-
-        {% if forloop.last and not forloop.first %}
-        </div><!-- cierre row grid -->
-        {% endif %}
-
+    {% endfor %}
+        </div>
+    </section>
     {% empty %}
         <p class="text-muted">{% trans "No hay proyectos disponibles." %}</p>
     {% endfor %}
-
-    {% else %}
-        <p class="text-muted">{% trans "No hay proyectos disponibles." %}</p>
-    {% endif %}
 
 </div>
 {% endblock %}

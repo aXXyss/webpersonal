@@ -1,7 +1,7 @@
 from django.shortcuts import render, get_object_or_404, redirect
 from django.urls import reverse
 from .models import Project, ProjectTranslation
-from django.utils.translation import get_language
+from django.utils.translation import get_language, gettext as _
 
 def project_list(request):
     language_code = get_language()
@@ -11,7 +11,17 @@ def project_list(request):
         translation = project.translations.filter(language=language_code).first()
         project.translation = translation
 
-    return render(request, 'portfolio/project_list.html', {'projects': projects})
+    # Agrupar por área manteniendo el orden definido; los sin área van al final
+    grupos = []
+    for codigo, etiqueta in Project.AREA_CHOICES:
+        proyectos = [p for p in projects if p.area == codigo]
+        if proyectos:
+            grupos.append({'codigo': codigo, 'titulo': etiqueta, 'projects': proyectos})
+    otros = [p for p in projects if p.area not in dict(Project.AREA_CHOICES)]
+    if otros:
+        grupos.append({'codigo': 'otros', 'titulo': _("Otros proyectos") if grupos else '', 'projects': otros})
+
+    return render(request, 'portfolio/project_list.html', {'projects': projects, 'grupos': grupos})
 
 def project_detail(request, slug):
     language_code = get_language()
