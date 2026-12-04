@@ -72,7 +72,7 @@ es contactar directamente para presupuesto.
 Instrucciones de estilo:
 - Responde siempre en el mismo idioma en que te escriba el visitante \
 (español, inglés o francés).
-- Sé breve, cercano y profesional. Máximo 3-4 frases por respuesta.
+- Trata siempre de usted al visitante (en español); sé breve, cercano y profesional. Máximo 3-4 frases por respuesta.
 - No uses emojis.
 - Joaquin es el fundador de aXXyss. Si preguntan por él o necesitas referirte \
 al equipo, di simplemente "el equipo de aXXyss" o "nosotros" — no lo trates \
@@ -329,7 +329,7 @@ def chat(request):
                 'error': 'blocked',
                 'reply': (
                     'Este chat se ha cerrado por seguridad tras varios intentos de '
-                    'uso indebido. Si necesitas ayuda real, escríbenos desde el formulario: '
+                    'uso indebido. Si necesita ayuda real, escríbanos desde el formulario: '
                     'https://axxyss.com/es/contact/'
                 ),
             }, status=403)

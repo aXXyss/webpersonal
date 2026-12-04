@@ -94,7 +94,7 @@ def recibir_mensaje(request):
             )
             respuesta = (
                 "Por ahora solo puedo leer mensajes de texto, no notas de voz. "
-                "¿Puedes escribir tu pregunta? Así te ayudo al momento. Estamos "
+                "¿Puede escribir su pregunta? Así le ayudo al momento. Estamos "
                 "trabajando para que los mensajes de voz también funcionen próximamente."
             )
             Mensaje.objects.create(conversacion=conversacion, direccion=Mensaje.SALIENTE, texto=respuesta)

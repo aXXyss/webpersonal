@@ -26,7 +26,7 @@ class TurnstileWidget(forms.Widget):
 class TurnstileField(forms.CharField):
     widget = TurnstileWidget
     default_error_messages = {
-        "required": _("Por favor, verifica que no eres un robot."),
+        "required": _("Por favor, verifique que no es un robot."),
         "invalid": _("La verificación ha fallado, inténtalo de nuevo."),
     }
 

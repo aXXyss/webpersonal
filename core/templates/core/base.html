@@ -107,7 +107,7 @@
             <div class="d-flex align-items-center flex-grow-1">
               <a class="navbar-brand font-weight-bolder ms-sm-3 text-sm d-flex align-items-center" 
                 href="/" rel="tooltip" title="aXXyss {% trans 'Soluciones' %}" data-placement="bottom">
-                <img src="{% static 'core/img/aXXyss.webp' %}" alt="Logo" class="logo" width="134" height="85">
+                <img src="{% static 'core/img/aXXyss.webp' %}" alt="aXXyss Soluciones" class="logo" width="134" height="85">
               </a>
             </div>
 
@@ -326,8 +326,7 @@
           <p class="text-dark text-sm font-weight-normal custom-margin">
             <span class="copyright text-muted">
               Copyright &copy; 2026 · 
-              <a href="https://axxyss.com" class="text-muted">aXXyss Soluciones</a> 
-              | {% trans "Desarrollo Web en Torrent" %}
+              <a href="https://axxyss.com" class="text-muted">aXXyss Soluciones</a>
             </span>
           </p>
           <p class="text-dark text-sm font-weight-normal custom-margin">
@@ -467,8 +466,7 @@
 <div class="help-widget-panel" id="helpWidgetPanel">
   <div class="help-widget-panel__header">
     <button class="help-widget-panel__close" id="helpWidgetClose" aria-label="{% trans 'Cerrar' %}">&times;</button>
-    <p class="help-widget-panel__greeting">{% trans "Hola" %}</p>
-    <p class="help-widget-panel__subtext">{% trans "¿En qué podemos ayudarte?" %}</p>
+    <p class="help-widget-panel__greeting">{% trans "¿En qué podemos ayudarle?" %}</p>
   </div>
 
   <div class="help-widget-panel__body">
@@ -483,13 +481,13 @@
     <div class="help-widget-chat" id="helpWidgetChat">
       <div class="help-widget-chat__messages" id="helpWidgetMessages">
         <div class="help-widget-chat__msg help-widget-chat__msg--bot">
-          {% trans "¡Hola! Soy un asistente automatizado de aXXyss. ¿En qué puedo ayudarte?" %}
+          {% trans "¡Hola! Soy un asistente automatizado de aXXyss. Cuénteme qué necesita." %}
         </div>
       </div>
       <form id="helpWidgetForm" class="help-widget-chat__form">
         {% csrf_token %}
         <input type="text" id="helpWidgetInput" class="help-widget-chat__input"
-               placeholder="{% trans 'Escribe tu pregunta...' %}" maxlength="500" autocomplete="off">
+               placeholder="{% trans 'Escriba su pregunta...' %}" maxlength="500" autocomplete="off">
         <button type="submit" class="help-widget-chat__send" aria-label="{% trans 'Enviar' %}">
           <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
             <path d="M15.964.686a.5.5 0 0 0-.65-.65L.767 5.855H.766l-.452.18a.5.5 0 0 0-.082.887l.41.26.001.002 4.995 3.178 3.178 4.995.002.002.26.41a.5.5 0 0 0 .886-.083l6-15Zm-1.833 1.89L6.637 10.07l-.215-.338a.5.5 0 0 0-.154-.154l-.338-.215 7.494-7.494 1.178-.471-.47 1.178Z"/>
@@ -499,11 +497,11 @@
     </div>
 
     <p class="help-widget-demo__note" style="margin-top: 10px;">
-      {% trans "¿Quieres hablar con una persona? Díselo al asistente y avisará al equipo." %}
+      {% trans "¿Desea hablar con una persona? Dígaselo al asistente y avisará al equipo." %}
     </p>
 
     <div class="help-widget-demo">
-      <p class="help-widget-demo__label">🤖 {% trans "¿Prefieres WhatsApp?" %}</p>
+      <p class="help-widget-demo__label">🤖 {% trans "¿Prefiere WhatsApp?" %}</p>
       <a href="https://wa.me/34641270827?text={% trans 'Hola, quiero probar el bot con IA'|urlencode %}"
         target="_blank" rel="noopener"
         class="help-widget-panel__action help-widget-panel__action--demo">
@@ -571,7 +569,7 @@
       errEl.style.color = '#c0392b';
       errEl.style.fontSize = '0.85rem';
       errEl.style.marginTop = '8px';
-      errEl.textContent = "{% trans 'No se pudo verificar. Recarga la página o prueba por WhatsApp.' %}";
+      errEl.textContent = "{% trans 'No se pudo verificar. Recargue la página o pruebe por WhatsApp.' %}";
       turnstileBox.insertAdjacentElement('afterend', errEl);
     }
 
@@ -692,7 +690,7 @@
             if (data.reply) {
               addMessage(data.reply, 'bot');
             } else {
-              addMessage("{% trans 'Ahora mismo no puedo responder, prueba por WhatsApp.' %}", 'bot');
+              addMessage("{% trans 'Ahora mismo no puedo responder, pruebe por WhatsApp.' %}", 'bot');
             }
           })
           .catch(function () {

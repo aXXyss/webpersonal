@@ -19,7 +19,7 @@ msgstr ""
 "X-Generator: Poedit 3.6\n"
 
 #: fields.py:29
-msgid "Por favor, verifica que no eres un robot."
+msgid "Por favor, verifique que no es un robot."
 msgstr "Please confirm that you are not a robot."
 
 #: fields.py:30
@@ -268,7 +268,7 @@ msgstr ""
 "<b>ERP: </b><a href=\"https://www.dolibarr.org/\" target=\"_blank\" "
 "rel=\"noopener\">Dolibarr</a>"
 
-#: templates/core/about.html:76
+#: templates/core/about.html:76 templates/core/demos.html:104
 msgid "Hablemos de su proyecto"
 msgstr "Let's talk about your project"
 
@@ -364,15 +364,15 @@ msgid "Hola"
 msgstr "Hello"
 
 #: templates/core/base.html:474
-msgid "¿En qué podemos ayudarte?"
+msgid "¿En qué podemos ayudarle?"
 msgstr "How can we help you?"
 
 #: templates/core/base.html:491
-msgid "¡Hola! Soy un asistente automatizado de aXXyss. ¿En qué puedo ayudarte?"
-msgstr "Hi! I'm an automated assistant from aXXyss. How can I help you?"
+msgid "¡Hola! Soy un asistente automatizado de aXXyss. Cuénteme qué necesita."
+msgstr "Hi! I'm an automated assistant from aXXyss. Tell me what you need."
 
 #: templates/core/base.html:497
-msgid "Escribe tu pregunta..."
+msgid "Escriba su pregunta..."
 msgstr "Type your question..."
 
 #: templates/core/base.html:498
@@ -414,11 +414,11 @@ msgid "WhatsApp"
 msgstr "WhatsApp"
 
 #: templates/core/base.html:588
-msgid "No se pudo verificar. Recarga la página o prueba por WhatsApp."
+msgid "No se pudo verificar. Recargue la página o pruebe por WhatsApp."
 msgstr "Verification failed. Reload the page or try WhatsApp instead."
 
 #: templates/core/base.html:648
-msgid "Ahora mismo no puedo responder, prueba por WhatsApp."
+msgid "Ahora mismo no puedo responder, pruebe por WhatsApp."
 msgstr "I can't respond right now, please try WhatsApp instead."
 
 #: templates/core/base.html:652
@@ -477,8 +477,8 @@ msgstr "Web showcases"
 #: templates/core/demos.html:30
 msgid ""
 "\n"
-"            ¿Necesitas una web para tu negocio? Aquí tienes ejemplos reales "
-"de lo que puedo crear para ti.\n"
+"            ¿Necesita una web para su negocio? Aquí tiene ejemplos reales "
+"de lo que puedo crear para usted.\n"
 "            Webs profesionales, rápidas y sin complicaciones.\n"
 "          "
 msgstr ""
@@ -500,23 +500,19 @@ msgid "Próximamente más demos disponibles."
 msgstr "More demos coming soon."
 
 #: templates/core/demos.html:97
-msgid "¿Te gusta lo que ves?"
+msgid "¿Le gusta lo que ve?"
 msgstr "Like what you see?"
 
 #: templates/core/demos.html:99
 msgid ""
 "\n"
-"              Puedo crear una web así para tu negocio. Entrega rápida, "
+"              Puedo crear una web así para su negocio. Entrega rápida, "
 "precio ajustado y sin complicaciones técnicas.\n"
 "            "
 msgstr ""
 "\n"
 "              I can build a website like this for your business. Fast "
 "delivery, fair price and no technical hassle. "
-
-#: templates/core/demos.html:104
-msgid "Hablemos de tu proyecto"
-msgstr "Let's talk about your project"
 
 #: templates/core/fuelaxflow.html:5
 msgid "FuelAxFlow — Gestión de carburante"
@@ -881,7 +877,7 @@ msgid "Dejar una reseña"
 msgstr "Leave a review"
 
 #: templates/core/home.html:219 templates/core/home.html:221
-msgid "Escanea para dejar tu reseña"
+msgid "Escanee para dejar su reseña"
 msgstr "Scan to leave your review"
 
 #: templates/core/infraestructura.html:5 templates/core/infraestructura.html:16
@@ -1206,11 +1202,11 @@ msgid "Hablemos de su despacho"
 msgstr "Let's talk about your firm"
 
 #: nuevo (arreglos rápidos)
-msgid "¿Quieres hablar con una persona? Díselo al asistente y avisará al equipo."
+msgid "¿Desea hablar con una persona? Dígaselo al asistente y avisará al equipo."
 msgstr "Want to talk to a person? Tell the assistant and it will notify the team."
 
 #: nuevo (arreglos rápidos)
-msgid "¿Prefieres WhatsApp?"
+msgid "¿Prefiere WhatsApp?"
 msgstr "Prefer WhatsApp?"
 
 #: nuevo (arreglos rápidos)

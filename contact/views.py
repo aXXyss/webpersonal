@@ -170,7 +170,7 @@ def contact(request):
 
             except Exception as e:
                 logger.error(f"Error enviando email: {e}", exc_info=True)
-                form.add_error(None, "Hubo un error al enviar tu mensaje. Por favor, inténtalo más tarde.")
+                form.add_error(None, "Hubo un error al enviar su mensaje. Por favor, inténtelo más tarde.")
 
         else:
             logger.warning(f"Validación fallida: {form.errors}")
