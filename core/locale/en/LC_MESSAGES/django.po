@@ -1360,3 +1360,11 @@ msgstr "<b>Process automation</b> with <a href='https://n8n.io' target='_blank' 
 #: nuevo (arreglos rápidos)
 msgid "Cuido la protección de datos (<b>RGPD</b>) desde el diseño: le explico qué datos se tratan, dónde y con qué proveedor."
 msgstr "I take data protection (<b>GDPR</b>) into account from the design stage: I explain which data is processed, where and with which provider."
+
+#: nuevo (arreglos rápidos)
+msgid "Software de gestión forestal, hecho sobre el terreno"
+msgstr "Forestry management software, built in the field"
+
+#: nuevo (arreglos rápidos)
+msgid "Joaquin Denis: software de gestión y trazabilidad forestal desarrollado sobre el terreno en Costa de Marfil, Camerún y Congo. Django, Python y Linux."
+msgstr "Joaquin Denis: forestry management and traceability software, developed in the field in Ivory Coast, Cameroon and Congo. Django, Python and Linux."
