@@ -9,10 +9,26 @@
 {# BORRADOR: sin indexar hasta que el despacho apruebe el texto. Al publicar, quitar este bloque, añadir 'ia' a sitemaps.py y enlazar desde la home y el menú. #}
 {% block robots %}<meta name="robots" content="noindex, nofollow" />{% endblock %}
 
-{% block background %}{% static 'core/img/ia-bg.jpg' %}{% endblock %}
+{% block background %}{% static 'core/img/ia-base.jpg' %}{% endblock %}
+
+{% block background_webp_style %}
+<style>
+  .page-header {
+    background-image: url('{% static 'core/img/ia-art-wide.webp' %}'), url('{% static 'core/img/ia-base.webp' %}') !important;
+    background-size: contain, cover !important;
+    background-position: center bottom, center !important;
+    background-repeat: no-repeat !important;
+  }
+  @media (max-width: 1023.98px) {
+    .page-header {
+      background-image: url('{% static 'core/img/ia-art-compact.webp' %}'), url('{% static 'core/img/ia-base.webp' %}') !important;
+    }
+  }
+</style>
+{% endblock %}
 
 {% block extra_css %}
-<link rel="preload" as="image" href="{% static 'core/img/ia-bg.webp' %}" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="{% static 'core/img/ia-base.webp' %}" type="image/webp" fetchpriority="high">
 {% endblock %}
 
 {% block headers %}
