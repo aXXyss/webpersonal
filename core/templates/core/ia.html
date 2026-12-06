@@ -30,15 +30,43 @@
         <h2>{% trans "Un caso real: MAIA en Martínez Abad Consultores" %}</h2>
         <p>{% blocktrans %}<b>MAIA</b> es el asistente que he desarrollado junto a <b>Martínez Abad Consultores</b>, una asesoría de Torrent (Valencia). Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita Wildix, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026.{% endblocktrans %}</p>
         <p>{% blocktrans %}La parte técnica la desarrollo y la mantengo yo. Los textos y las respuestas los gestiona el propio despacho, y además me encargo de su web WordPress.{% endblocktrans %}</p>
-        {# PENDIENTE: capturas de MAIA (datos ficticios), cifras agregadas de uso y logo del despacho, cuando estén listos y revisados por Gabi. #}
+        {# PENDIENTE (a rellenar por Joaquín): cifras reales de uso (llamadas atendidas, recados, enlaces enviados), capturas sin datos reales, logo del despacho, y su valoración personal (qué le sorprendió, qué haría distinto). #}
 
-        <h2>{% trans "Cómo funciona" %}</h2>
+        <h2>{% trans "Making of: cómo se construyó MAIA" %}</h2>
+
+        <h3>{% trans "El punto de partida" %}</h3>
+        <p>{% blocktrans %}Martínez Abad Consultores es un despacho de unos diez empleados y unos 600 clientes. Muchos escriben por WhatsApp, unos 30 mensajes al día atendidos por cuatro personas desde un único número, y todos llaman por teléfono. El titular tenía claras las prioridades: primero el teléfono, después WhatsApp, luego los archivos y las citas.{% endblocktrans %}</p>
+        <p>{% blocktrans %}Lo que pedía era sencillo de decir y difícil de hacer bien: que cualquier llamada, también fuera de horario, entre primero por el asistente; que recoja recados con nombre, motivo y destinatario y avise a recepción; que envíe por WhatsApp el enlace para reservar cita o la ubicación; y que no dé nunca criterio fiscal o jurídico sobre un caso concreto.{% endblocktrans %}</p>
+        <p>{% blocktrans %}¿Por qué una solución propia? Yo ya tenía un prototipo de asistente de WhatsApp que el titular probó y le gustó. Pesó también el control: el despacho edita los textos y la base de conocimiento en su propio Google Drive, sin pasar por mí y sin tocar el editor técnico. Y su programa de contabilidad no tiene API pública, así que no intenté integrarlo: preferí resolver bien la atención, las citas y los recados.{% endblocktrans %}</p>
+
+        <h3>{% trans "Cómo funciona por teléfono" %}</h3>
+        <p>{% blocktrans %}Si el cliente no pulsa nada, contesta MAIA. Se identifica como asistente virtual con inteligencia artificial, avisa de que la llamada puede grabarse y remite a la política de privacidad. Después escucha, entiende lo que se le pide y responde con dos fuentes: unas <b>instrucciones</b> (cómo debe hablar y qué debe hacer y qué no) y una <b>base de conocimiento</b> (los datos del despacho: servicios, equipo, preguntas frecuentes). Si un dato no está, no se lo inventa: dice que lo confirmará el despacho.{% endblocktrans %}</p>
+        <p>{% trans "Esto es lo que puede hacer durante la llamada:" %}</p>
         <ul>
-            <li>{% trans "El cliente escribe por WhatsApp o llama a la centralita." %}</li>
-            <li>{% trans "El asistente responde con la información que el despacho ha preparado y recoge el recado." %}</li>
-            <li>{% trans "Si hace falta una persona, pasa la llamada o avisa al equipo." %}</li>
-            <li>{% trans "Los textos se editan sin tocar código." %}</li>
+            <li>{% blocktrans %}<b>Consultar el horario y los cierres</b>, siempre en una hoja que mantiene el despacho, nunca de memoria.{% endblocktrans %}</li>
+            <li>{% blocktrans %}<b>Enviar un enlace al WhatsApp</b> del móvil desde el que llama el cliente (reserva de cita, ubicación, política de privacidad), sin que tenga que apuntar nada. Siempre pregunta antes y solo lo envía con un «sí» claro. Enviar un enlace no equivale a reservar: MAIA nunca dice «cita confirmada».{% endblocktrans %}</li>
+            <li>{% blocktrans %}<b>Registrar un recado</b> con nombre, destinatario y motivo, y avisar por correo a recepción.{% endblocktrans %}</li>
+            <li>{% blocktrans %}<b>Pasar la llamada</b> a recepción o a la persona pedida, solo con el despacho abierto. Fuera de horario no transfiere: ofrece dejar un recado. A la dirección no se le pasa la llamada directamente: solo recado o cita.{% endblocktrans %}</li>
         </ul>
+        <p>{% blocktrans %}Tampoco da criterio fiscal, laboral o jurídico sobre un caso concreto, no informa del estado de los expedientes y no recoge datos sensibles: avisa con tacto y no los anota.{% endblocktrans %}</p>
+        <p>{% blocktrans %}El principio de diseño que más me ha servido: el comportamiento va en las instrucciones, los hechos en la base de conocimiento, y las comprobaciones que no pueden fallar (¿está cerrado ese día?, ¿tengo el nombre?) van en código aparte, no en el texto.{% endblocktrans %}</p>
+
+        <h3>{% trans "Y por WhatsApp" %}</h3>
+        <p>{% blocktrans %}El mismo cerebro atiende por WhatsApp. Lo monté con n8n, fuera de la centralita, precisamente para reutilizar la misma lógica en voz y en mensajes. Entiende también notas de voz, que transcribe, e imágenes.{% endblocktrans %}</p>
+
+        <h3>{% trans "Lo que no salió a la primera" %}</h3>
+        <p>{% blocktrans %}<b>Una apertura abortada.</b> Estaba previsto abrir al público el viernes 13 de noviembre. La noche anterior, el envío de correo empezó a fallar a ratos. Sin correo, el asistente habría dicho «lo dejo anotado» sin que nadie en recepción se enterase. El titular decidió abortar y devolví la centralita a su estado anterior. Añadí un segundo camino de envío de respaldo en los tres flujos que mandan avisos, probé todo de nuevo y abrimos el 20 de noviembre.{% endblocktrans %}</p>
+        <p>{% blocktrans %}<b>Recados para días cerrados.</b> Se pidió una cita para un lunes de puente y el asistente la anotó y avisó al despacho como si nada. Primero lo intenté con más frases en las instrucciones, pero ya rozaban el límite de la plataforma y un texto no garantiza nada. La solución fue mover la comprobación a código: un flujo de n8n valida la fecha antes de guardar (fin de semana, festivo, fecha pasada) y, si no es válida, no registra nada y propone el siguiente día de atención. La lección: para frenar a un bot por datos, validar en código es más fiable que añadir frases al prompt.{% endblocktrans %}</p>
+        <p>{% blocktrans %}<b>Entender el habla real.</b> Por teléfono la gente no habla como en un formulario: deja frases a medias, hace pausas al dictar un nombre, dice «sí, claro» sin querer despedirse o saluda y pide algo en la misma frase. Cada caso acabó en una regla explícita. En la despedida hubo que desactivar la detección de interrupciones, porque un ruido de fondo cortaba al asistente.{% endblocktrans %}</p>
+        <p>{% blocktrans %}<b>Sugerencias inventadas.</b> Al final de la llamada MAIA pregunta si el cliente tiene alguna sugerencia. El agente que traía la plataforma a veces fabricaba el comentario. Lo resolví con un mini-agente aparte, solo para recoger sugerencias, al que el principal delega al cerrar. Tiene un efecto secundario: a veces repite la pregunta. Lo estamos vigilando.{% endblocktrans %}</p>
+        <p>{% blocktrans %}<b>WhatsApp lento.</b> Al principio cada respuesta tardaba unos 10 segundos, porque se leían las instrucciones y la hoja de cierres en cada mensaje. Con una caché que se refresca cada dos minutos, el asistente responde en unos 2,4 segundos.{% endblocktrans %}</p>
+
+        <h3>{% trans "Quién hace qué" %}</h3>
+        <p>{% blocktrans %}Yo me encargo de la arquitectura, los flujos de n8n, la configuración del asistente de voz, la redacción técnica de las instrucciones, el servidor, las integraciones, las pruebas, la seguridad y las copias. El despacho aporta el conocimiento del negocio, mantiene la base de conocimiento, los textos de WhatsApp y la hoja de festivos y cierres, valida cada versión y toma las decisiones. Cada versión de las instrucciones la valida el titular a mano, y siempre queda la anterior validada como vuelta atrás.{% endblocktrans %}</p>
+        <p>{% blocktrans %}Las piezas: centralita Wildix con su Voice Bot, voz sintética de ElevenLabs, modelos de OpenAI, n8n en un servidor propio, WhatsApp Business Platform de Meta, YouCanBook.me para las citas y Google Docs, Sheets y Drive como panel de control que edita el propio despacho.{% endblocktrans %}</p>
+
+        <h3>{% trans "Cuánto se tardó" %}</h3>
+        <p>{% blocktrans %}Unas cuatro semanas de configuración del asistente de voz hasta abrirlo (del 23 de octubre al 20 de noviembre) y unas siete semanas desde que arrancó el proyecto en octubre hasta tener WhatsApp y teléfono en producción: WhatsApp abierto a los clientes el 16 de noviembre y el teléfono el 20. Las instrucciones del asistente de voz van ya por la versión 97.{% endblocktrans %}</p>
 
         <h2>{% trans "Qué puedo hacer por su empresa" %}</h2>
         <ul>
