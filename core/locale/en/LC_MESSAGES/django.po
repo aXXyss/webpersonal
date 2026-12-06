@@ -1368,3 +1368,31 @@ msgstr "Forestry management software, built in the field"
 #: nuevo (arreglos rápidos)
 msgid "Joaquin Denis: software de gestión y trazabilidad forestal desarrollado sobre el terreno en Costa de Marfil, Camerún y Congo. Django, Python y Linux."
 msgstr "Joaquin Denis: forestry management and traceability software, developed in the field in Ivory Coast, Cameroon and Congo. Django, Python and Linux."
+
+#: nuevo (arreglos rápidos)
+msgid "Software a medida y automatización, del terreno al despacho"
+msgstr "Custom software and automation, from the field to the firm"
+
+#: nuevo (arreglos rápidos)
+msgid "Joaquin Denis: software a medida, trazabilidad forestal y automatización con IA para WhatsApp y teléfono. Trabajo sobre el terreno en Costa de Marfil, Camerún y Congo. Django, Python y Linux."
+msgstr "Joaquin Denis: custom software, forestry traceability and AI automation for WhatsApp and phone. Work in the field in Ivory Coast, Cameroon and Congo. Django, Python and Linux."
+
+#: nuevo (arreglos rápidos)
+msgid "Soy Joaquin Denis, desarrollador independiente. Hago software de gestión y trazabilidad para la industria forestal y de transformación de la madera y, desde hace poco, asistentes de inteligencia artificial y automatización para despachos y empresas. Trabajo desde <b>Torrent (Valencia)</b> con clientes en África central, Europa y América del Norte."
+msgstr "I'm Joaquin Denis, an independent developer. I build management and traceability software for the forestry and timber processing industry and, more recently, artificial intelligence assistants and automation for firms and businesses. I work from <b>Torrent (Valencia)</b> with clients in Central Africa, Europe and North America."
+
+#: nuevo (arreglos rápidos)
+msgid "Lo último: automatización con IA"
+msgstr "The latest: AI automation"
+
+#: nuevo (arreglos rápidos)
+msgid "Desde hace poco dedico cada vez más tiempo a lo que se puede automatizar con inteligencia artificial: asistentes que atienden WhatsApp y teléfono, y flujos que se ocupan de tareas repetitivas. Es la misma idea de siempre, software que resuelve un problema real y que el cliente puede mantener, aplicada ahora a la atención al cliente de despachos y empresas."
+msgstr "Lately I spend more and more time on what can be automated with artificial intelligence: assistants that answer WhatsApp and phone, and workflows that take care of repetitive tasks. It is the same idea as always, software that solves a real problem and that the client can maintain, now applied to customer service in firms and businesses."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>IA y automatización</b>: asistentes de WhatsApp y teléfono, y automatización de procesos"
+msgstr "<b>AI and automation</b>: WhatsApp and phone assistants, and process automation"
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Automatización e IA: </b><a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a>, modelos de OpenAI y Anthropic, WhatsApp Business Platform"
+msgstr "<b>Automation and AI: </b><a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a>, OpenAI and Anthropic models, WhatsApp Business Platform"

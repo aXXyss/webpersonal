@@ -1394,3 +1394,31 @@ msgstr "Logiciels de gestion forestière, conçus sur le terrain"
 #: nuevo (arreglos rápidos)
 msgid "Joaquin Denis: software de gestión y trazabilidad forestal desarrollado sobre el terreno en Costa de Marfil, Camerún y Congo. Django, Python y Linux."
 msgstr "Joaquin Denis : logiciels de gestion et de traçabilité forestière, développés sur le terrain en Côte d'Ivoire, au Cameroun et au Congo. Django, Python et Linux."
+
+#: nuevo (arreglos rápidos)
+msgid "Software a medida y automatización, del terreno al despacho"
+msgstr "Logiciels sur mesure et automatisation, du terrain au cabinet"
+
+#: nuevo (arreglos rápidos)
+msgid "Joaquin Denis: software a medida, trazabilidad forestal y automatización con IA para WhatsApp y teléfono. Trabajo sobre el terreno en Costa de Marfil, Camerún y Congo. Django, Python y Linux."
+msgstr "Joaquin Denis : logiciels sur mesure, traçabilité forestière et automatisation par IA pour WhatsApp et le téléphone. Travail sur le terrain en Côte d'Ivoire, au Cameroun et au Congo. Django, Python et Linux."
+
+#: nuevo (arreglos rápidos)
+msgid "Soy Joaquin Denis, desarrollador independiente. Hago software de gestión y trazabilidad para la industria forestal y de transformación de la madera y, desde hace poco, asistentes de inteligencia artificial y automatización para despachos y empresas. Trabajo desde <b>Torrent (Valencia)</b> con clientes en África central, Europa y América del Norte."
+msgstr "Je suis Joaquin Denis, développeur indépendant. Je conçois des logiciels de gestion et de traçabilité pour l'industrie forestière et du bois et, plus récemment, des assistants d'intelligence artificielle et de l'automatisation pour cabinets et entreprises. Je travaille depuis <b>Torrent (Valence)</b> avec des clients en Afrique centrale, en Europe et en Amérique du Nord."
+
+#: nuevo (arreglos rápidos)
+msgid "Lo último: automatización con IA"
+msgstr "Dernière étape : l'automatisation par IA"
+
+#: nuevo (arreglos rápidos)
+msgid "Desde hace poco dedico cada vez más tiempo a lo que se puede automatizar con inteligencia artificial: asistentes que atienden WhatsApp y teléfono, y flujos que se ocupan de tareas repetitivas. Es la misma idea de siempre, software que resuelve un problema real y que el cliente puede mantener, aplicada ahora a la atención al cliente de despachos y empresas."
+msgstr "Depuis peu, je consacre de plus en plus de temps à ce que l'on peut automatiser grâce à l'intelligence artificielle : des assistants qui répondent sur WhatsApp et au téléphone, et des flux qui prennent en charge les tâches répétitives. C'est la même idée de toujours, un logiciel qui résout un vrai problème et que le client peut maintenir, appliquée désormais à l'accueil des clients des cabinets et des entreprises."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>IA y automatización</b>: asistentes de WhatsApp y teléfono, y automatización de procesos"
+msgstr "<b>IA et automatisation</b> : assistants WhatsApp et téléphone, et automatisation de processus"
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Automatización e IA: </b><a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a>, modelos de OpenAI y Anthropic, WhatsApp Business Platform"
+msgstr "<b>Automatisation et IA : </b><a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a>, modèles d'OpenAI et d'Anthropic, WhatsApp Business Platform"

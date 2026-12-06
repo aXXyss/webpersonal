@@ -2,7 +2,7 @@
 
 {% load i18n %}
 {% block title %}{% blocktrans %}Sobre mí{% endblocktrans %}{% endblock %}
-{% block meta_description %}{% blocktrans %}Joaquin Denis: software de gestión y trazabilidad forestal desarrollado sobre el terreno en Costa de Marfil, Camerún y Congo. Django, Python y Linux.{% endblocktrans %}{% endblock %}
+{% block meta_description %}{% blocktrans %}Joaquin Denis: software a medida, trazabilidad forestal y automatización con IA para WhatsApp y teléfono. Trabajo sobre el terreno en Costa de Marfil, Camerún y Congo. Django, Python y Linux.{% endblocktrans %}{% endblock %}
 
 {% block background %}{% load static %}{% static 'core/img/about-bg.jpg' %}{% endblock %}
 
@@ -21,7 +21,7 @@
 {% endblock %}
 
 {% block headers %}
-<h1 class="text-white font-weight-black">{% trans "Software de gestión forestal, hecho sobre el terreno" %}</h1>
+<h1 class="text-white font-weight-black">{% trans "Software a medida y automatización, del terreno al despacho" %}</h1>
 <p class="lead text-white mt-3">{% trans "Suiza · Costa de Marfil · Venezuela · Camerún · Congo · España" %}</p>
 {% endblock %}
 
@@ -39,7 +39,7 @@
     <div class="col-lg-7 col-md-8">
 
                 <h2>{% blocktrans %}Quién soy{% endblocktrans %}</h2>
-        <p>{% blocktrans %}Soy Joaquin Denis, desarrollador independiente especializado en software de gestión y trazabilidad para la industria forestal y de transformación de la madera. Trabajo desde <b>Torrent (Valencia)</b> con clientes en África central, Europa y América del Norte.{% endblocktrans %}</p>
+        <p>{% blocktrans %}Soy Joaquin Denis, desarrollador independiente. Hago software de gestión y trazabilidad para la industria forestal y de transformación de la madera y, desde hace poco, asistentes de inteligencia artificial y automatización para despachos y empresas. Trabajo desde <b>Torrent (Valencia)</b> con clientes en África central, Europa y América del Norte.{% endblocktrans %}</p>
 
         <h2>{% blocktrans %}Casi treinta años en el sector{% endblocktrans %}</h2>
         <p>{% blocktrans %}Nací en <b>Suiza</b>, donde estudié delineación industrial y trabajé en varias empresas, primero como delineante y, desde 1991, como programador de COBOL en mainframes Bull DPS 7. Esa base técnica, del dibujo industrial al código, es la que llevé a Costa de Marfil.{% endblocktrans %}</p>
@@ -51,6 +51,10 @@
         <p>{% blocktrans %}Porque conozco el terreno. Sé lo que es un parque de troncos, una carta de porte y un permiso de corte. Sé lo que pasa cuando el enlace satelital se cae a mitad de una sincronización y el equipo de campo sigue trabajando igualmente. Ese contexto no se aprende leyendo una especificación.{% endblocktrans %}</p>
         <p>{% blocktrans %}El software de gestión que desarrollé está en explotación continua en <b>Congo desde 2006</b> y en <b>Camerún desde 2013</b>, y ambas concesiones están certificadas <b>OLB</b>. Cubre la cadena entera: prospección, inventario GPS, explotación, parque de troncos, aserradero, embarque y facturación.{% endblocktrans %}</p>
 
+        <h2>{% trans "Lo último: automatización con IA" %}</h2>
+        <p>{% blocktrans %}Desde hace poco dedico cada vez más tiempo a lo que se puede automatizar con inteligencia artificial: asistentes que atienden WhatsApp y teléfono, y flujos que se ocupan de tareas repetitivas. Es la misma idea de siempre, software que resuelve un problema real y que el cliente puede mantener, aplicada ahora a la atención al cliente de despachos y empresas.{% endblocktrans %}</p>
+        {# Al publicar /ia/, enlazarla aquí. #}
+
         <h2>{% blocktrans %}Cómo trabajo{% endblocktrans %}</h2>
         <p>{% blocktrans %}En remoto la mayor parte del tiempo, con desplazamientos a terreno cuando el proyecto lo requiere: puesta en marcha, formación de equipos o resolución de incidencias que necesitan estar allí. Hablo español y francés, y trabajo habitualmente en ambos idiomas con equipos multiculturales.{% endblocktrans %}</p>
 
@@ -58,6 +62,7 @@
         <ul>
             <li>{% blocktrans %}<b>Trazabilidad y conformidad</b>: geolocalización de origen, cadena de custodia, declaraciones EUDR{% endblocktrans %}</li>
             <li>{% blocktrans %}<b>Software de gestión</b> a medida para explotación forestal y transformación{% endblocktrans %}</li>
+            <li>{% blocktrans %}<b>IA y automatización</b>: asistentes de WhatsApp y teléfono, y automatización de procesos{% endblocktrans %}</li>
             <li>{% blocktrans %}<b>Modernización de sistemas legacy</b> hacia aplicaciones web sin pérdida de datos{% endblocktrans %}</li>
             <li>{% blocktrans %}<b>Infraestructura</b>: servidores Linux, bases de datos, copias de seguridad y continuidad{% endblocktrans %}</li>
             <li>{% blocktrans %}<b>Desarrollo web</b> y sitios corporativos con Django y WordPress{% endblocktrans %}</li>
@@ -70,6 +75,7 @@
             <li>{% blocktrans %}<b>Datos y cartografía: </b><a href="https://mariadb.org/" target="_blank" rel="noopener">MariaDB</a>, <a href="https://www.mysql.com/" target="_blank" rel="noopener">MySQL</a>, <a href="https://qgis.org/" target="_blank" rel="noopener">QGIS</a>, importación GPS{% endblocktrans %}</li>
             <li>{% blocktrans %}<b>Servidores: </b><a href="https://www.debian.org/" target="_blank" rel="noopener">Linux (Debian</a>, <a href="https://ubuntu.com/" target="_blank" rel="noopener">Ubuntu</a>), <a href="https://nginx.org/" target="_blank" rel="noopener">nginx</a>, <a href="https://gunicorn.org/" target="_blank" rel="noopener">gunicorn</a>, <a href="https://httpd.apache.org/" target="_blank" rel="noopener">Apache</a>{% endblocktrans %}</li>
             <li>{% blocktrans %}<b>Virtualización: </b><a href="https://www.proxmox.com/" target="_blank" rel="noopener">Proxmox</a>, Docker{% endblocktrans %}</li>
+            <li>{% blocktrans %}<b>Automatización e IA: </b><a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a>, modelos de OpenAI y Anthropic, WhatsApp Business Platform{% endblocktrans %}</li>
             <li>{% blocktrans %}<b>ERP: </b><a href="https://www.dolibarr.org/" target="_blank" rel="noopener">Dolibarr</a>{% endblocktrans %}</li>
         </ul>
 
