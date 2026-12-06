@@ -29,6 +29,10 @@
 
 {% block extra_css %}
 <link rel="preload" as="image" href="{% static 'core/img/ia-base.webp' %}" type="image/webp" fetchpriority="high">
+<style>
+  /* Subtítulos más pequeños que los títulos de sección (h2 = 1.5em en el tema) */
+  .ia-content h3 { font-size: 1.15em; font-weight: 700; color: #333; margin-top: 1.6em; margin-bottom: 0.4em; }
+</style>
 {% endblock %}
 
 {% block headers %}
@@ -38,7 +42,7 @@
 
 {% block content %}
 <div class="row justify-content-center">
-    <div class="col-lg-9">
+    <div class="col-lg-9 ia-content">
 
         <h2>{% trans "Asistentes que atienden por WhatsApp y por teléfono" %}</h2>
         <p>{% blocktrans %}Desarrollo asistentes con inteligencia artificial que responden a sus clientes por <b>WhatsApp</b>, por <b>teléfono</b> y desde la web: informan, recogen recados, envían el enlace para reservar cita y pasan la llamada a una persona cuando hace falta. Los textos y las respuestas los edita su propio equipo, sin depender de mí para cada cambio.{% endblocktrans %}</p>
