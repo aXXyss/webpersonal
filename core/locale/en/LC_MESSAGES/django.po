@@ -1310,8 +1310,8 @@ msgid "Un caso real: MAIA en Martínez Abad Consultores"
 msgstr "A real case: MAIA at Martínez Abad Consultores"
 
 #: nuevo (arreglos rápidos)
-msgid "<b>MAIA</b> es el asistente que he desarrollado junto a <b>Martínez Abad Consultores</b>, una asesoría de Torrent (Valencia). Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita Wildix, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026."
-msgstr "<b>MAIA</b> is the assistant I developed together with <b>Martínez Abad Consultores</b>, an advisory firm in Torrent (Valencia). It serves their clients on WhatsApp and by phone, on top of their Wildix phone system, and passes calls to the team when appropriate. The voice assistant has been running since November 2026."
+msgid "<b>MAIA</b> es el asistente que he desarrollado junto a <b><a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a></b>, una asesoría de Torrent (Valencia). Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita <a href='https://www.wildix.com' target='_blank' rel='noopener'>Wildix</a>, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026."
+msgstr "<b>MAIA</b> is the assistant I developed together with <b><a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a></b>, an advisory firm in Torrent (Valencia). It serves their clients on WhatsApp and by phone, on top of their <a href='https://www.wildix.com' target='_blank' rel='noopener'>Wildix</a> phone system, and passes calls to the team when appropriate. The voice assistant has been running since November 2026."
 
 #: nuevo (arreglos rápidos)
 msgid "La parte técnica la desarrollo y la mantengo yo. Los textos y las respuestas los gestiona el propio despacho, y además me encargo de su web WordPress."
@@ -1354,8 +1354,8 @@ msgid "<b>Chat en su web</b>, con aviso al equipo cuando alguien quiere hablar c
 msgstr "<b>Chat on your website</b>, alerting the team when someone wants to talk to a person."
 
 #: nuevo (arreglos rápidos)
-msgid "<b>Automatización de procesos</b> con n8n: recepción de documentos, avisos, correos y tareas repetitivas."
-msgstr "<b>Process automation</b> with n8n: document intake, notifications, emails and repetitive tasks."
+msgid "<b>Automatización de procesos</b> con <a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a>: recepción de documentos, avisos, correos y tareas repetitivas."
+msgstr "<b>Process automation</b> with <a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a>: document intake, notifications, emails and repetitive tasks."
 
 #: nuevo (arreglos rápidos)
 msgid "Cuido la protección de datos (<b>RGPD</b>) desde el diseño: le explico qué datos se tratan, dónde y con qué proveedor."
