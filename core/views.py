@@ -77,6 +77,9 @@ def servicios(request):
 def software(request):
     return render(request, "core/software.html")
 
+def ia(request):
+    return render(request, "core/ia.html")
+
 
 def infraestructura(request):
     """URL antigua: la página se integró en Servicios (sección Servidores). 301."""

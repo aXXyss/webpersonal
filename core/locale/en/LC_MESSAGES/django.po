@@ -1284,3 +1284,79 @@ msgstr "Over thirty-five years of programming"
 #: nuevo (arreglos rápidos)
 msgid "Nací en <b>Suiza</b>, donde estudié delineación industrial y trabajé en varias empresas, primero como delineante y, desde 1991, como programador de COBOL en mainframes Bull DPS 7. Esa base técnica, del dibujo industrial al código, es la que llevé a Costa de Marfil."
 msgstr "I was born in <b>Switzerland</b>, where I trained as an industrial draftsman and worked for several companies, first as a draftsman and, from 1991, as a COBOL programmer on Bull DPS 7 mainframes. That technical foundation, from industrial drawing to code, is what I took with me to Ivory Coast."
+
+#: nuevo (arreglos rápidos)
+msgid "IA y automatización para despachos y empresas"
+msgstr "AI and automation for firms and businesses"
+
+#: nuevo (arreglos rápidos)
+msgid "Asistentes de IA para WhatsApp y teléfono, y automatización de procesos con n8n. Caso real: MAIA en Martínez Abad Consultores, Valencia."
+msgstr "AI assistants for WhatsApp and phone, and process automation with n8n. Real case: MAIA at Martínez Abad Consultores, Valencia."
+
+#: nuevo (arreglos rápidos)
+msgid "Asistentes de WhatsApp y teléfono, y automatización de procesos para despachos y empresas"
+msgstr "WhatsApp and phone assistants, and process automation for firms and businesses"
+
+#: nuevo (arreglos rápidos)
+msgid "Asistentes que atienden por WhatsApp y por teléfono"
+msgstr "Assistants that answer on WhatsApp and by phone"
+
+#: nuevo (arreglos rápidos)
+msgid "Desarrollo asistentes con inteligencia artificial que responden a sus clientes por <b>WhatsApp</b>, por <b>teléfono</b> y desde la web: informan, recogen recados, gestionan citas y pasan la llamada a una persona cuando hace falta. Los textos y las respuestas los edita su propio equipo, sin depender de mí para cada cambio."
+msgstr "I build artificial intelligence assistants that answer your customers on <b>WhatsApp</b>, by <b>phone</b> and from your website: they provide information, take messages, manage appointments and pass the call to a person when needed. Your own team edits the texts and answers, without depending on me for every change."
+
+#: nuevo (arreglos rápidos)
+msgid "Un caso real: MAIA en Martínez Abad Consultores"
+msgstr "A real case: MAIA at Martínez Abad Consultores"
+
+#: nuevo (arreglos rápidos)
+msgid "<b>MAIA</b> es el asistente que he desarrollado junto a <b>Martínez Abad Consultores</b>, una asesoría de Valencia. Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita Wildix, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026."
+msgstr "<b>MAIA</b> is the assistant I developed together with <b>Martínez Abad Consultores</b>, an advisory firm in Valencia. It serves their clients on WhatsApp and by phone, on top of their Wildix phone system, and passes calls to the team when appropriate. The voice assistant has been running since November 2026."
+
+#: nuevo (arreglos rápidos)
+msgid "Yo me ocupo de la parte técnica y el despacho mantiene los textos. También mantengo su web WordPress."
+msgstr "I take care of the technical side and the firm maintains the texts. I also maintain their WordPress website."
+
+#: nuevo (arreglos rápidos)
+msgid "Cómo funciona"
+msgstr "How it works"
+
+#: nuevo (arreglos rápidos)
+msgid "El cliente escribe por WhatsApp o llama a la centralita."
+msgstr "The customer writes on WhatsApp or calls the phone system."
+
+#: nuevo (arreglos rápidos)
+msgid "El asistente responde con la información que el despacho ha preparado y recoge el recado."
+msgstr "The assistant answers with the information the firm has prepared and takes the message."
+
+#: nuevo (arreglos rápidos)
+msgid "Si hace falta una persona, pasa la llamada o avisa al equipo."
+msgstr "If a person is needed, it passes the call or alerts the team."
+
+#: nuevo (arreglos rápidos)
+msgid "Los textos se editan sin tocar código."
+msgstr "Texts are edited without touching any code."
+
+#: nuevo (arreglos rápidos)
+msgid "Qué puedo hacer por su empresa"
+msgstr "What I can do for your business"
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Asistente de WhatsApp</b> para atender consultas frecuentes y recoger datos de contacto."
+msgstr "<b>WhatsApp assistant</b> to handle frequent questions and collect contact details."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Asistente de voz</b> para su centralita telefónica."
+msgstr "<b>Voice assistant</b> for your phone system."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Chat en su web</b>, con aviso al equipo cuando alguien quiere hablar con una persona."
+msgstr "<b>Chat on your website</b>, alerting the team when someone wants to talk to a person."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Automatización de procesos</b> con n8n: recepción de documentos, avisos, correos y tareas repetitivas."
+msgstr "<b>Process automation</b> with n8n: document intake, notifications, emails and repetitive tasks."
+
+#: nuevo (arreglos rápidos)
+msgid "Cuido la protección de datos (<b>RGPD</b>) desde el diseño: le explico qué datos se tratan, dónde y con qué proveedor."
+msgstr "I take data protection (<b>GDPR</b>) into account from the design stage: I explain which data is processed, where and with which provider."

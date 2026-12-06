@@ -1310,3 +1310,79 @@ msgstr "Plus de trente-cinq ans de programmation"
 #: nuevo (arreglos rápidos)
 msgid "Nací en <b>Suiza</b>, donde estudié delineación industrial y trabajé en varias empresas, primero como delineante y, desde 1991, como programador de COBOL en mainframes Bull DPS 7. Esa base técnica, del dibujo industrial al código, es la que llevé a Costa de Marfil."
 msgstr "Je suis né en <b>Suisse</b>, où j'ai suivi une formation de dessinateur industriel et travaillé dans plusieurs entreprises, d'abord comme dessinateur puis, dès 1991, comme programmeur COBOL sur mainframes Bull DPS 7. Cette base technique, du dessin industriel au code, est celle que j'ai emportée en Côte d'Ivoire."
+
+#: nuevo (arreglos rápidos)
+msgid "IA y automatización para despachos y empresas"
+msgstr "IA et automatisation pour cabinets et entreprises"
+
+#: nuevo (arreglos rápidos)
+msgid "Asistentes de IA para WhatsApp y teléfono, y automatización de procesos con n8n. Caso real: MAIA en Martínez Abad Consultores, Valencia."
+msgstr "Assistants IA pour WhatsApp et le téléphone, et automatisation de processus avec n8n. Cas réel : MAIA chez Martínez Abad Consultores, Valence."
+
+#: nuevo (arreglos rápidos)
+msgid "Asistentes de WhatsApp y teléfono, y automatización de procesos para despachos y empresas"
+msgstr "Assistants WhatsApp et téléphone, et automatisation de processus pour cabinets et entreprises"
+
+#: nuevo (arreglos rápidos)
+msgid "Asistentes que atienden por WhatsApp y por teléfono"
+msgstr "Des assistants qui répondent sur WhatsApp et au téléphone"
+
+#: nuevo (arreglos rápidos)
+msgid "Desarrollo asistentes con inteligencia artificial que responden a sus clientes por <b>WhatsApp</b>, por <b>teléfono</b> y desde la web: informan, recogen recados, gestionan citas y pasan la llamada a una persona cuando hace falta. Los textos y las respuestas los edita su propio equipo, sin depender de mí para cada cambio."
+msgstr "Je développe des assistants d'intelligence artificielle qui répondent à vos clients sur <b>WhatsApp</b>, par <b>téléphone</b> et depuis votre site web : ils informent, prennent les messages, gèrent les rendez-vous et passent l'appel à une personne quand c'est nécessaire. Votre équipe modifie elle-même les textes et les réponses, sans dépendre de moi pour chaque changement."
+
+#: nuevo (arreglos rápidos)
+msgid "Un caso real: MAIA en Martínez Abad Consultores"
+msgstr "Un cas réel : MAIA chez Martínez Abad Consultores"
+
+#: nuevo (arreglos rápidos)
+msgid "<b>MAIA</b> es el asistente que he desarrollado junto a <b>Martínez Abad Consultores</b>, una asesoría de Valencia. Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita Wildix, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026."
+msgstr "<b>MAIA</b> est l'assistant que j'ai développé avec <b>Martínez Abad Consultores</b>, un cabinet de conseil de Valence. Il répond à ses clients sur WhatsApp et par téléphone, sur son standard Wildix, et transfère les appels à l'équipe quand il le faut. L'assistant vocal fonctionne depuis novembre 2026."
+
+#: nuevo (arreglos rápidos)
+msgid "Yo me ocupo de la parte técnica y el despacho mantiene los textos. También mantengo su web WordPress."
+msgstr "Je m'occupe de la partie technique et le cabinet gère les textes. Je maintiens aussi son site WordPress."
+
+#: nuevo (arreglos rápidos)
+msgid "Cómo funciona"
+msgstr "Comment ça marche"
+
+#: nuevo (arreglos rápidos)
+msgid "El cliente escribe por WhatsApp o llama a la centralita."
+msgstr "Le client écrit sur WhatsApp ou appelle le standard."
+
+#: nuevo (arreglos rápidos)
+msgid "El asistente responde con la información que el despacho ha preparado y recoge el recado."
+msgstr "L'assistant répond avec les informations préparées par le cabinet et prend le message."
+
+#: nuevo (arreglos rápidos)
+msgid "Si hace falta una persona, pasa la llamada o avisa al equipo."
+msgstr "Si une personne est nécessaire, il transfère l'appel ou prévient l'équipe."
+
+#: nuevo (arreglos rápidos)
+msgid "Los textos se editan sin tocar código."
+msgstr "Les textes se modifient sans toucher au code."
+
+#: nuevo (arreglos rápidos)
+msgid "Qué puedo hacer por su empresa"
+msgstr "Ce que je peux faire pour votre entreprise"
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Asistente de WhatsApp</b> para atender consultas frecuentes y recoger datos de contacto."
+msgstr "<b>Assistant WhatsApp</b> pour répondre aux questions fréquentes et recueillir les coordonnées."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Asistente de voz</b> para su centralita telefónica."
+msgstr "<b>Assistant vocal</b> pour votre standard téléphonique."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Chat en su web</b>, con aviso al equipo cuando alguien quiere hablar con una persona."
+msgstr "<b>Chat sur votre site web</b>, avec alerte à l'équipe quand quelqu'un souhaite parler à une personne."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Automatización de procesos</b> con n8n: recepción de documentos, avisos, correos y tareas repetitivas."
+msgstr "<b>Automatisation de processus</b> avec n8n : réception de documents, alertes, e-mails et tâches répétitives."
+
+#: nuevo (arreglos rápidos)
+msgid "Cuido la protección de datos (<b>RGPD</b>) desde el diseño: le explico qué datos se tratan, dónde y con qué proveedor."
+msgstr "Je tiens compte de la protection des données (<b>RGPD</b>) dès la conception : je vous explique quelles données sont traitées, où et avec quel prestataire."

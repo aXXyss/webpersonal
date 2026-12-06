@@ -1,0 +1,56 @@
+{% extends 'core/base.html' %}
+{% load i18n %}
+{% load static %}
+
+{% block title %}{% trans "IA y automatización para despachos y empresas" %}{% endblock %}
+
+{% block meta_description %}{% blocktrans %}Asistentes de IA para WhatsApp y teléfono, y automatización de procesos con n8n. Caso real: MAIA en Martínez Abad Consultores, Valencia.{% endblocktrans %}{% endblock %}
+
+{# BORRADOR: sin indexar hasta que el despacho apruebe el texto. Al publicar, quitar este bloque, añadir 'ia' a sitemaps.py y enlazar desde la home y el menú. #}
+{% block robots %}<meta name="robots" content="noindex, nofollow" />{% endblock %}
+
+{% block background %}{% static 'core/img/ia-bg.jpg' %}{% endblock %}
+
+{% block extra_css %}
+<link rel="preload" as="image" href="{% static 'core/img/ia-bg.webp' %}" type="image/webp" fetchpriority="high">
+{% endblock %}
+
+{% block headers %}
+<h1 class="text-white font-weight-black">{% trans "IA y automatización" %}</h1>
+<p class="lead text-white mt-3">{% trans "Asistentes de WhatsApp y teléfono, y automatización de procesos para despachos y empresas" %}</p>
+{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-9">
+
+        <h2>{% trans "Asistentes que atienden por WhatsApp y por teléfono" %}</h2>
+        <p>{% blocktrans %}Desarrollo asistentes con inteligencia artificial que responden a sus clientes por <b>WhatsApp</b>, por <b>teléfono</b> y desde la web: informan, recogen recados, gestionan citas y pasan la llamada a una persona cuando hace falta. Los textos y las respuestas los edita su propio equipo, sin depender de mí para cada cambio.{% endblocktrans %}</p>
+
+        <h2>{% trans "Un caso real: MAIA en Martínez Abad Consultores" %}</h2>
+        <p>{% blocktrans %}<b>MAIA</b> es el asistente que he desarrollado junto a <b>Martínez Abad Consultores</b>, una asesoría de Valencia. Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita Wildix, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026.{% endblocktrans %}</p>
+        <p>{% blocktrans %}Yo me ocupo de la parte técnica y el despacho mantiene los textos. También mantengo su web WordPress.{% endblocktrans %}</p>
+        {# PENDIENTE: capturas de MAIA (datos ficticios), cifras agregadas de uso y logo del despacho, cuando estén listos y revisados por Gabi. #}
+
+        <h2>{% trans "Cómo funciona" %}</h2>
+        <ul>
+            <li>{% trans "El cliente escribe por WhatsApp o llama a la centralita." %}</li>
+            <li>{% trans "El asistente responde con la información que el despacho ha preparado y recoge el recado." %}</li>
+            <li>{% trans "Si hace falta una persona, pasa la llamada o avisa al equipo." %}</li>
+            <li>{% trans "Los textos se editan sin tocar código." %}</li>
+        </ul>
+
+        <h2>{% trans "Qué puedo hacer por su empresa" %}</h2>
+        <ul>
+            <li>{% blocktrans %}<b>Asistente de WhatsApp</b> para atender consultas frecuentes y recoger datos de contacto.{% endblocktrans %}</li>
+            <li>{% blocktrans %}<b>Asistente de voz</b> para su centralita telefónica.{% endblocktrans %}</li>
+            <li>{% blocktrans %}<b>Chat en su web</b>, con aviso al equipo cuando alguien quiere hablar con una persona.{% endblocktrans %}</li>
+            <li>{% blocktrans %}<b>Automatización de procesos</b> con n8n: recepción de documentos, avisos, correos y tareas repetitivas.{% endblocktrans %}</li>
+        </ul>
+        <p>{% blocktrans %}Cuido la protección de datos (<b>RGPD</b>) desde el diseño: le explico qué datos se tratan, dónde y con qué proveedor.{% endblocktrans %}</p>
+
+        <p><a class="btn btn-lg btn-cta shadow-lg mt-3" href="{% url 'contact:contact' %}">{% trans "Hablemos de su proyecto" %}</a></p>
+
+    </div>
+</div>
+{% endblock %}
