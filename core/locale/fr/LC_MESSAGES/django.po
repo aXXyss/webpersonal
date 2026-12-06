@@ -1316,8 +1316,8 @@ msgid "IA y automatización para despachos y empresas"
 msgstr "IA et automatisation pour cabinets et entreprises"
 
 #: nuevo (arreglos rápidos)
-msgid "Asistentes de IA para WhatsApp y teléfono, y automatización de procesos con n8n. Caso real: MAIA en Martínez Abad Consultores, Torrent (Valencia)."
-msgstr "Assistants IA pour WhatsApp et le téléphone, et automatisation de processus avec n8n. Cas réel : MAIA chez Martínez Abad Consultores, Torrent (Valence)."
+msgid "Asistentes de IA para WhatsApp y teléfono, y automatización de procesos con n8n. Caso real: MACIA en Martínez Abad Consultores, Torrent (Valencia)."
+msgstr "Assistants IA pour WhatsApp et le téléphone, et automatisation de processus avec n8n. Cas réel : MACIA chez Martínez Abad Consultores, Torrent (Valence)."
 
 #: nuevo (arreglos rápidos)
 msgid "Asistentes de WhatsApp y teléfono, y automatización de procesos para despachos y empresas"
@@ -1328,16 +1328,16 @@ msgid "Asistentes que atienden por WhatsApp y por teléfono"
 msgstr "Des assistants qui répondent sur WhatsApp et au téléphone"
 
 #: nuevo (arreglos rápidos)
-msgid "Desarrollo asistentes con inteligencia artificial que responden a sus clientes por <b>WhatsApp</b>, por <b>teléfono</b> y desde la web: informan, recogen recados, gestionan citas y pasan la llamada a una persona cuando hace falta. Los textos y las respuestas los edita su propio equipo, sin depender de mí para cada cambio."
-msgstr "Je développe des assistants d'intelligence artificielle qui répondent à vos clients sur <b>WhatsApp</b>, par <b>téléphone</b> et depuis votre site web : ils informent, prennent les messages, gèrent les rendez-vous et passent l'appel à une personne quand c'est nécessaire. Votre équipe modifie elle-même les textes et les réponses, sans dépendre de moi pour chaque changement."
+msgid "Desarrollo asistentes con inteligencia artificial que responden a sus clientes por <b>WhatsApp</b>, por <b>teléfono</b> y desde la web: informan, recogen recados, envían el enlace para reservar cita y pasan la llamada a una persona cuando hace falta. Los textos y las respuestas los edita su propio equipo, sin depender de mí para cada cambio."
+msgstr "Je développe des assistants d'intelligence artificielle qui répondent à vos clients sur <b>WhatsApp</b>, par <b>téléphone</b> et depuis votre site web : ils informent, prennent les messages, envoient le lien pour prendre rendez-vous et passent l'appel à une personne quand c'est nécessaire. Votre équipe modifie elle-même les textes et les réponses, sans dépendre de moi pour chaque changement."
 
 #: nuevo (arreglos rápidos)
-msgid "Un caso real: MAIA en Martínez Abad Consultores"
-msgstr "Un cas réel : MAIA chez Martínez Abad Consultores"
+msgid "Un caso real: MACIA en Martínez Abad Consultores"
+msgstr "Un cas réel : MACIA chez Martínez Abad Consultores"
 
 #: nuevo (arreglos rápidos)
-msgid "<b>MAIA</b> es el asistente que he desarrollado junto a <b><a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a></b>, una asesoría de Torrent (Valencia). Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita <a href='https://www.wildix.com' target='_blank' rel='noopener'>Wildix</a>, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026."
-msgstr "<b>MAIA</b> est l'assistant que j'ai développé avec <b><a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a></b>, un cabinet de conseil à Torrent (Valence). Il répond à ses clients sur WhatsApp et par téléphone, sur son standard <a href='https://www.wildix.com' target='_blank' rel='noopener'>Wildix</a>, et transfère les appels à l'équipe quand il le faut. L'assistant vocal fonctionne depuis novembre 2026."
+msgid "<b>MACIA</b> es el asistente que he desarrollado junto a <b><a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a></b>, una asesoría de Torrent (Valencia). Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita <a href='https://www.wildix.com' target='_blank' rel='noopener'>Wildix</a>, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026."
+msgstr "<b>MACIA</b> est l'assistant que j'ai développé avec <b><a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a></b>, un cabinet de conseil à Torrent (Valence). Il répond à ses clients sur WhatsApp et par téléphone, sur son standard <a href='https://www.wildix.com' target='_blank' rel='noopener'>Wildix</a>, et transfère les appels à l'équipe quand il le faut. L'assistant vocal fonctionne depuis novembre 2026."
 
 #: nuevo (arreglos rápidos)
 msgid "La parte técnica la desarrollo y la mantengo yo. Los textos y las respuestas los gestiona el propio despacho, y además me encargo de su web WordPress."
