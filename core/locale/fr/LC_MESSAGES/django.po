@@ -1316,8 +1316,8 @@ msgid "IA y automatización para despachos y empresas"
 msgstr "IA et automatisation pour cabinets et entreprises"
 
 #: nuevo (arreglos rápidos)
-msgid "Asistentes de IA para WhatsApp y teléfono, y automatización de procesos con n8n. Caso real: MAIA en Martínez Abad Consultores, Valencia."
-msgstr "Assistants IA pour WhatsApp et le téléphone, et automatisation de processus avec n8n. Cas réel : MAIA chez Martínez Abad Consultores, Valence."
+msgid "Asistentes de IA para WhatsApp y teléfono, y automatización de procesos con n8n. Caso real: MAIA en Martínez Abad Consultores, Torrent (Valencia)."
+msgstr "Assistants IA pour WhatsApp et le téléphone, et automatisation de processus avec n8n. Cas réel : MAIA chez Martínez Abad Consultores, Torrent (Valence)."
 
 #: nuevo (arreglos rápidos)
 msgid "Asistentes de WhatsApp y teléfono, y automatización de procesos para despachos y empresas"
@@ -1336,12 +1336,12 @@ msgid "Un caso real: MAIA en Martínez Abad Consultores"
 msgstr "Un cas réel : MAIA chez Martínez Abad Consultores"
 
 #: nuevo (arreglos rápidos)
-msgid "<b>MAIA</b> es el asistente que he desarrollado junto a <b>Martínez Abad Consultores</b>, una asesoría de Valencia. Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita Wildix, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026."
-msgstr "<b>MAIA</b> est l'assistant que j'ai développé avec <b>Martínez Abad Consultores</b>, un cabinet de conseil de Valence. Il répond à ses clients sur WhatsApp et par téléphone, sur son standard Wildix, et transfère les appels à l'équipe quand il le faut. L'assistant vocal fonctionne depuis novembre 2026."
+msgid "<b>MAIA</b> es el asistente que he desarrollado junto a <b>Martínez Abad Consultores</b>, una asesoría de Torrent (Valencia). Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita Wildix, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026."
+msgstr "<b>MAIA</b> est l'assistant que j'ai développé avec <b>Martínez Abad Consultores</b>, un cabinet de conseil à Torrent (Valence). Il répond à ses clients sur WhatsApp et par téléphone, sur son standard Wildix, et transfère les appels à l'équipe quand il le faut. L'assistant vocal fonctionne depuis novembre 2026."
 
 #: nuevo (arreglos rápidos)
-msgid "Yo me ocupo de la parte técnica y el despacho mantiene los textos. También mantengo su web WordPress."
-msgstr "Je m'occupe de la partie technique et le cabinet gère les textes. Je maintiens aussi son site WordPress."
+msgid "La parte técnica la desarrollo y la mantengo yo. Los textos y las respuestas los gestiona el propio despacho, y además me encargo de su web WordPress."
+msgstr "Je développe et maintiens la partie technique. Le cabinet gère lui-même les textes et les réponses, et je m'occupe aussi de son site WordPress."
 
 #: nuevo (arreglos rápidos)
 msgid "Cómo funciona"
