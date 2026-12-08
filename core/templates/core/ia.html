@@ -6,9 +6,6 @@
 
 {% block meta_description %}{% blocktrans %}Asistentes de IA para WhatsApp y teléfono, y automatización de procesos con n8n. Caso real: MACIA en Martínez Abad Consultores, Torrent (Valencia).{% endblocktrans %}{% endblock %}
 
-{# BORRADOR: sin indexar hasta que el despacho apruebe el texto. Al publicar, quitar este bloque, añadir 'ia' a sitemaps.py y enlazar desde la home y el menú. #}
-{% block robots %}<meta name="robots" content="noindex, nofollow" />{% endblock %}
-
 {% block background %}{% static 'core/img/ia-base.jpg' %}{% endblock %}
 
 {% block background_webp_style %}
@@ -48,7 +45,7 @@
         <p>{% blocktrans %}Desarrollo asistentes con inteligencia artificial que responden a sus clientes por <b>WhatsApp</b>, por <b>teléfono</b> y desde la web: informan, recogen recados, envían el enlace para reservar cita y pasan la llamada a una persona cuando hace falta. Los textos y las respuestas los edita su propio equipo, sin depender de mí para cada cambio.{% endblocktrans %}</p>
 
         <h2>{% trans "Un caso real: MACIA en Martínez Abad Consultores" %}</h2>
-        <p>{% blocktrans %}<b>MACIA</b> es el asistente que he desarrollado junto a <b><a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a></b>, una asesoría de Torrent (Valencia). Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita <a href='https://www.wildix.com' target='_blank' rel='noopener'>Wildix</a>, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026.{% endblocktrans %}</p>
+        <p>{% blocktrans %}<b>MACIA</b> es el asistente que he desarrollado junto a <b><a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a></b>, una asesoría de Torrent (Valencia). Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita Wildix, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026.{% endblocktrans %}</p>
         <p>{% blocktrans %}La parte técnica la desarrollo y la mantengo yo. Los textos y las respuestas los gestiona el propio despacho, y además me encargo de su web WordPress.{% endblocktrans %}</p>
         {# PENDIENTE (a rellenar por Joaquín): cifras reales de uso (llamadas atendidas, recados, enlaces enviados), capturas sin datos reales, logo del despacho, y su valoración personal (qué le sorprendió, qué haría distinto). #}
 
@@ -60,7 +57,7 @@
         <p>{% blocktrans %}¿Por qué una solución propia? Yo ya tenía un prototipo de asistente de WhatsApp que el titular probó y le gustó. Pesó también el control: el despacho edita los textos y la base de conocimiento en su propio Google Drive, sin pasar por mí y sin tocar el editor técnico.{% endblocktrans %}</p>
 
         <h3>{% trans "Cómo funciona por teléfono" %}</h3>
-        <p>{% blocktrans %}Si el cliente no pulsa nada, contesta MACIA. Se identifica como asistente virtual con inteligencia artificial, avisa de que la llamada puede grabarse y remite a la política de privacidad. Después escucha, entiende lo que se le pide y responde con dos fuentes: unas <b>instrucciones</b> (cómo debe hablar y qué debe hacer y qué no) y una <b>base de conocimiento</b> (los datos del despacho: servicios, equipo, preguntas frecuentes). Si un dato no está, no se lo inventa: dice que lo confirmará el despacho.{% endblocktrans %}</p>
+        <p>{% blocktrans %}Si el cliente no pulsa nada, contesta MACIA. Se presenta como MACIA, la IA de Martínez Abad Consultores, avisa de que la llamada puede grabarse y remite a la política de privacidad. Después escucha, entiende lo que se le pide y responde con dos fuentes: unas <b>instrucciones</b> (cómo debe hablar y qué debe hacer y qué no) y una <b>base de conocimiento</b> (los datos del despacho: servicios, equipo, preguntas frecuentes). Si un dato no está, no se lo inventa: dice que lo confirmará el despacho.{% endblocktrans %}</p>
         <p>{% trans "Esto es lo que puede hacer durante la llamada:" %}</p>
         <ul>
             <li>{% blocktrans %}<b>Consultar el horario y los cierres</b>, siempre en una hoja que mantiene el despacho, nunca de memoria.{% endblocktrans %}</li>
@@ -83,7 +80,7 @@
 
         <h3>{% trans "Quién hace qué" %}</h3>
         <p>{% blocktrans %}Yo me encargo de la arquitectura, los flujos de <a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a>, la configuración del asistente de voz, la redacción técnica de las instrucciones, el servidor, las integraciones, las pruebas, la seguridad y las copias. El despacho aporta el conocimiento del negocio, mantiene la base de conocimiento, los textos de WhatsApp y la hoja de festivos y cierres, valida cada versión y toma las decisiones. Cada versión de las instrucciones la valida el titular a mano, y siempre queda la anterior validada como vuelta atrás.{% endblocktrans %}</p>
-        <p>{% blocktrans %}Las piezas: centralita <a href='https://www.wildix.com' target='_blank' rel='noopener'>Wildix</a> con su Voice Bot, voz sintética de ElevenLabs, modelos de OpenAI, <a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a> en un servidor propio, WhatsApp Business Platform de Meta, YouCanBook.me para las citas y Google Docs, Sheets y Drive como panel de control que edita el propio despacho.{% endblocktrans %}</p>
+        <p>{% blocktrans %}Las piezas: centralita Wildix con su Voice Bot, voz sintética de ElevenLabs, modelos de OpenAI, <a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a> en un servidor propio, WhatsApp Business Platform de Meta, YouCanBook.me para las citas y Google Docs, Sheets y Drive como panel de control que edita el propio despacho.{% endblocktrans %}</p>
 
         <h3>{% trans "Cuánto se tardó" %}</h3>
         <p>{% blocktrans %}Unas cuatro semanas de configuración del asistente de voz hasta abrirlo (del 23 de octubre al 20 de noviembre) y unas siete semanas desde que arrancó el proyecto en octubre hasta tener WhatsApp y teléfono en producción: WhatsApp abierto a los clientes el 16 de noviembre y el teléfono el 20.{% endblocktrans %}</p>
