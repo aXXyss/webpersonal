@@ -1408,3 +1408,7 @@ msgstr "Custom software · Websites and servers · AI assistants for advisory fi
 #: nuevo (arreglos rápidos)
 msgid "Ver cómo se construyó un asistente real"
 msgstr "See how a real assistant was built"
+
+#: nuevo (arreglos rápidos)
+msgid "IA"
+msgstr "AI"

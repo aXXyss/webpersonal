@@ -29,6 +29,8 @@
 <style>
   /* Subtítulos más pequeños que los títulos de sección (h2 = 1.5em en el tema) */
   .ia-content h3 { font-size: 1.15em; font-weight: 700; color: #333; margin-top: 1.6em; margin-bottom: 0.4em; }
+  .ia-logo { display:inline-block; background:#2b2d42; border-radius:10px; padding:14px 20px; margin:0 0 1em; }
+  .ia-logo img { display:block; width:150px; height:auto; }
 </style>
 {% endblock %}
 
@@ -45,6 +47,7 @@
         <p>{% blocktrans %}Desarrollo asistentes con inteligencia artificial que responden a sus clientes por <b>WhatsApp</b>, por <b>teléfono</b> y desde la web: informan, recogen recados, envían el enlace para reservar cita y pasan la llamada a una persona cuando hace falta. Los textos y las respuestas los edita su propio equipo, sin depender de mí para cada cambio.{% endblocktrans %}</p>
 
         <h2>{% trans "Un caso real: MACIA en Martínez Abad Consultores" %}</h2>
+        <a class="ia-logo" href="https://www.martinez-abad.es" target="_blank" rel="noopener"><img src="{% static 'core/img/martinez-abad-logo.webp' %}" alt="Martínez Abad Consultores" width="250" height="144" loading="lazy"></a>
         <p>{% blocktrans %}<b>MACIA</b> es el asistente que he desarrollado junto a <b><a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a></b>, una asesoría de Torrent (Valencia). Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita Wildix, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026.{% endblocktrans %}</p>
         <p>{% blocktrans %}La parte técnica la desarrollo y la mantengo yo. Los textos y las respuestas los gestiona el propio despacho, y además me encargo de su web WordPress.{% endblocktrans %}</p>
         {# PENDIENTE (a rellenar por Joaquín): cifras reales de uso (llamadas atendidas, recados, enlaces enviados), capturas sin datos reales, logo del despacho, y su valoración personal (qué le sorprendió, qué haría distinto). #}

@@ -1434,3 +1434,7 @@ msgstr "Logiciels sur mesure · Sites web et serveurs · Assistants IA pour cabi
 #: nuevo (arreglos rápidos)
 msgid "Ver cómo se construyó un asistente real"
 msgstr "Voir comment un assistant réel a été construit"
+
+#: nuevo (arreglos rápidos)
+msgid "IA"
+msgstr "IA"
