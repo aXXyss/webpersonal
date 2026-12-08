@@ -1438,3 +1438,111 @@ msgstr "Voir comment un assistant réel a été construit"
 #: nuevo (arreglos rápidos)
 msgid "IA"
 msgstr "IA"
+
+#: nuevo (arreglos rápidos)
+msgid "<a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a> es un despacho de unos diez empleados. Muchos de sus clientes escriben por WhatsApp, unos 30 mensajes al día atendidos por cuatro personas desde un único número, y todos llaman por teléfono. El titular tenía claras las prioridades: primero el teléfono, después WhatsApp, luego los archivos y las citas."
+msgstr "<a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a> est un cabinet d'une dizaine de salariés. Beaucoup de ses clients écrivent sur WhatsApp, environ 30 messages par jour traités par quatre personnes depuis un seul numéro, et tous appellent par téléphone. Les priorités du dirigeant étaient claires : d'abord le téléphone, ensuite WhatsApp, puis les fichiers et les rendez-vous."
+
+#: nuevo (arreglos rápidos)
+msgid "Lo que pedía era sencillo de decir y difícil de hacer bien: que cualquier llamada, también fuera de horario, entre primero por el asistente; que recoja recados con nombre, motivo y destinatario y avise a recepción; que envíe por WhatsApp el enlace para reservar cita o la ubicación; y que no dé nunca criterio fiscal o jurídico sobre un caso concreto."
+msgstr "La demande était simple à dire et difficile à bien réaliser : que tout appel, y compris hors horaires, passe d'abord par l'assistant ; qu'il prenne des messages avec nom, motif et destinataire et prévienne l'accueil ; qu'il envoie par WhatsApp le lien de prise de rendez-vous ou l'adresse ; et qu'il ne donne jamais de conseil fiscal ou juridique sur un cas concret."
+
+#: nuevo (arreglos rápidos)
+msgid "¿Por qué una solución propia? Yo ya tenía un prototipo de asistente de WhatsApp que el titular probó y le gustó. Pesó también el control: el despacho edita los textos y la base de conocimiento en su propio Google Drive, sin pasar por mí y sin tocar el editor técnico."
+msgstr "Pourquoi une solution sur mesure ? J'avais déjà un prototype d'assistant WhatsApp que le dirigeant avait testé et apprécié. Le contrôle a aussi compté : le cabinet modifie les textes et la base de connaissances dans son propre Google Drive, sans passer par moi et sans toucher à l'éditeur technique."
+
+#: nuevo (arreglos rápidos)
+msgid "Si el cliente no pulsa nada, contesta MACIA. Se presenta como MACIA, la IA de Martínez Abad Consultores, avisa de que la llamada puede grabarse y remite a la política de privacidad. Después escucha, entiende lo que se le pide y responde con dos fuentes: unas <b>instrucciones</b> (cómo debe hablar y qué debe hacer y qué no) y una <b>base de conocimiento</b> (los datos del despacho: servicios, equipo, preguntas frecuentes). Si un dato no está, no se lo inventa: dice que lo confirmará el despacho."
+msgstr "Si le client n'appuie sur rien, MACIA répond. Elle se présente comme MACIA, l'IA de Martínez Abad Consultores, prévient que l'appel peut être enregistré et renvoie à la politique de confidentialité. Ensuite elle écoute, comprend la demande et répond à partir de deux sources : des <b>instructions</b> (comment elle doit parler, ce qu'elle doit faire et ne pas faire) et une <b>base de connaissances</b> (les données du cabinet : services, équipe, questions fréquentes). Si une information manque, elle ne l'invente pas : elle dit que le cabinet la confirmera."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Consultar el horario y los cierres</b>, siempre en una hoja que mantiene el despacho, nunca de memoria."
+msgstr "<b>Consulter les horaires et les fermetures</b>, toujours dans une feuille tenue par le cabinet, jamais de mémoire."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Enviar un enlace al WhatsApp</b> del móvil desde el que llama el cliente (reserva de cita, ubicación, política de privacidad), sin que tenga que apuntar nada. Siempre pregunta antes y solo lo envía con un «sí» claro. Enviar un enlace no equivale a reservar: MACIA nunca dice «cita confirmada»."
+msgstr "<b>Envoyer un lien sur le WhatsApp</b> du mobile depuis lequel le client appelle (prise de rendez-vous, adresse, politique de confidentialité), sans qu'il ait rien à noter. Elle demande toujours avant et n'envoie qu'avec un « oui » clair. Envoyer un lien n'est pas réserver : MACIA ne dit jamais « rendez-vous confirmé »."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Registrar un recado</b> con nombre, destinatario y motivo, y avisar por correo a recepción."
+msgstr "<b>Prendre un message</b> avec nom, destinataire et motif, et prévenir l'accueil par e-mail."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Pasar la llamada</b> a recepción o a la persona pedida, solo con el despacho abierto. Fuera de horario no transfiere: ofrece dejar un recado. A la dirección no se le pasa la llamada directamente: solo recado o cita."
+msgstr "<b>Transférer l'appel</b> à l'accueil ou à la personne demandée, uniquement quand le cabinet est ouvert. Hors horaires elle ne transfère pas : elle propose de laisser un message. Les appels ne sont pas passés directement à la direction : uniquement un message ou un rendez-vous."
+
+#: nuevo (arreglos rápidos)
+msgid "Tampoco da criterio fiscal, laboral o jurídico sobre un caso concreto, no informa del estado de los expedientes y no recoge datos sensibles: avisa con tacto y no los anota."
+msgstr "Elle ne donne pas de conseil fiscal, social ou juridique sur un cas concret, n'informe pas de l'état des dossiers et ne recueille pas de données sensibles : elle prévient avec tact et ne les note pas."
+
+#: nuevo (arreglos rápidos)
+msgid "El principio de diseño que más me ha servido: el comportamiento va en las instrucciones, los hechos en la base de conocimiento, y las comprobaciones que no pueden fallar (¿está cerrado ese día?, ¿tengo el nombre?) van en código aparte, no en el texto."
+msgstr "Le principe de conception qui m'a le plus servi : le comportement va dans les instructions, les faits dans la base de connaissances, et les vérifications qui ne doivent pas échouer (est-ce fermé ce jour-là ? ai-je le nom ?) vont dans du code à part, pas dans le texte."
+
+#: nuevo (arreglos rápidos)
+msgid "El mismo cerebro atiende por WhatsApp. Lo monté con <a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a>, fuera de la centralita, precisamente para reutilizar la misma lógica en voz y en mensajes. Entiende también notas de voz, que transcribe, e imágenes."
+msgstr "Le même cerveau répond sur WhatsApp. Je l'ai monté avec <a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a>, en dehors du standard, précisément pour réutiliser la même logique en voix et en messages. Il comprend aussi les notes vocales, qu'il transcrit, et les images."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Una apertura abortada.</b> Estaba previsto abrir al público el viernes 13 de noviembre. La noche anterior, el envío de correo empezó a fallar a ratos. Sin correo, el asistente habría dicho «lo dejo anotado» sin que nadie en recepción se enterase. El titular decidió abortar y devolví la centralita a su estado anterior. Añadí un segundo camino de envío de respaldo en los tres flujos que mandan avisos, probé todo de nuevo y abrimos el 20 de noviembre."
+msgstr "<b>Une ouverture avortée.</b> L'ouverture au public était prévue le vendredi 13 novembre. La veille au soir, l'envoi d'e-mails s'est mis à échouer par moments. Sans e-mail, l'assistant aurait dit « c'est noté » sans que personne à l'accueil ne le sache. Le dirigeant a décidé d'annuler et j'ai remis le standard dans son état précédent. J'ai ajouté une seconde voie d'envoi de secours dans les trois flux qui envoient des alertes, j'ai tout retesté et nous avons ouvert le 20 novembre."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Recados para días cerrados.</b> Se pidió una cita para un lunes de puente y el asistente la anotó y avisó al despacho como si nada. Primero lo intenté con más frases en las instrucciones, pero ya rozaban el límite de la plataforma y un texto no garantiza nada. La solución fue mover la comprobación a código: un flujo de <a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a> valida la fecha antes de guardar (fin de semana, festivo, fecha pasada) y, si no es válida, no registra nada y propone el siguiente día de atención. La lección: para frenar a un bot por datos, validar en código es más fiable que añadir frases al prompt."
+msgstr "<b>Des messages pour des jours fermés.</b> Un rendez-vous a été demandé pour un lundi de pont et l'assistant l'a noté et a prévenu le cabinet comme si de rien n'était. J'ai d'abord essayé d'ajouter des phrases aux instructions, mais elles frôlaient déjà la limite de la plateforme et un texte ne garantit rien. La solution a été de déplacer la vérification dans le code : un flux <a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a> valide la date avant d'enregistrer (week-end, jour férié, date passée) et, si elle n'est pas valide, n'enregistre rien et propose le prochain jour ouvré. La leçon : pour freiner un bot sur des données, valider dans le code est plus fiable qu'ajouter des phrases au prompt."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Entender el habla real.</b> Por teléfono la gente no habla como en un formulario: deja frases a medias, hace pausas al dictar un nombre, dice «sí, claro» sin querer despedirse o saluda y pide algo en la misma frase. Cada caso acabó en una regla explícita. En la despedida hubo que desactivar la detección de interrupciones, porque un ruido de fondo cortaba al asistente."
+msgstr "<b>Comprendre la parole réelle.</b> Au téléphone, on ne parle pas comme dans un formulaire : on laisse des phrases en suspens, on fait des pauses en dictant un nom, on dit « oui, bien sûr » sans vouloir raccrocher, ou on salue et on demande quelque chose dans la même phrase. Chaque cas a fini en règle explicite. Au moment de l'au revoir, il a fallu désactiver la détection d'interruptions, car un bruit de fond coupait l'assistant."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>Sugerencias inventadas.</b> Al final de la llamada MACIA pregunta si el cliente tiene alguna sugerencia. El agente que traía la plataforma a veces fabricaba el comentario. Lo resolví con un mini-agente aparte, solo para recoger sugerencias, al que el principal delega al cerrar. Tiene un efecto secundario: a veces repite la pregunta. Lo estamos vigilando."
+msgstr "<b>Des suggestions inventées.</b> À la fin de l'appel, MACIA demande si le client a une suggestion. L'agent fourni par la plateforme fabriquait parfois le commentaire. Je l'ai résolu avec un mini-agent séparé, uniquement pour recueillir les suggestions, auquel l'agent principal délègue en fin d'appel. Effet secondaire : il répète parfois la question. Nous le surveillons."
+
+#: nuevo (arreglos rápidos)
+msgid "<b>WhatsApp lento.</b> Al principio cada respuesta tardaba unos 10 segundos, porque se leían las instrucciones y la hoja de cierres en cada mensaje. Con una caché que se refresca cada dos minutos, el asistente responde en unos 2,4 segundos."
+msgstr "<b>WhatsApp lent.</b> Au début, chaque réponse prenait environ 10 secondes, car les instructions et la feuille des fermetures étaient relues à chaque message. Avec un cache rafraîchi toutes les deux minutes, l'assistant répond en environ 2,4 secondes."
+
+#: nuevo (arreglos rápidos)
+msgid "Yo me encargo de la arquitectura, los flujos de <a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a>, la configuración del asistente de voz, la redacción técnica de las instrucciones, el servidor, las integraciones, las pruebas, la seguridad y las copias. El despacho aporta el conocimiento del negocio, mantiene la base de conocimiento, los textos de WhatsApp y la hoja de festivos y cierres, valida cada versión y toma las decisiones. Cada versión de las instrucciones la valida el titular a mano, y siempre queda la anterior validada como vuelta atrás."
+msgstr "Je m'occupe de l'architecture, des flux <a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a>, de la configuration de l'assistant vocal, de la rédaction technique des instructions, du serveur, des intégrations, des tests, de la sécurité et des sauvegardes. Le cabinet apporte la connaissance du métier, tient à jour la base de connaissances, les textes WhatsApp et la feuille des jours fériés et fermetures, valide chaque version et prend les décisions. Chaque version des instructions est validée à la main par le dirigeant, et la précédente version validée est toujours conservée comme retour arrière."
+
+#: nuevo (arreglos rápidos)
+msgid "Las piezas: centralita IP con su bot de voz, voz sintética de ElevenLabs, modelos de OpenAI, <a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a> en un servidor propio, WhatsApp Business Platform de Meta, YouCanBook.me para las citas y Google Docs, Sheets y Drive como panel de control que edita el propio despacho."
+msgstr "Les pièces : un standard IP avec son bot vocal, la voix de synthèse d'ElevenLabs, des modèles d'OpenAI, <a href='https://n8n.io' target='_blank' rel='noopener'>n8n</a> sur un serveur dédié, WhatsApp Business Platform de Meta, YouCanBook.me pour les rendez-vous et Google Docs, Sheets et Drive comme tableau de bord modifié par le cabinet lui-même."
+
+#: nuevo (arreglos rápidos)
+msgid "Unas cuatro semanas de configuración del asistente de voz hasta abrirlo (del 23 de octubre al 20 de noviembre) y unas siete semanas desde que arrancó el proyecto en octubre hasta tener WhatsApp y teléfono en producción: WhatsApp abierto a los clientes el 16 de noviembre y el teléfono el 20."
+msgstr "Environ quatre semaines de configuration de l'assistant vocal jusqu'à l'ouverture (du 23 octobre au 20 novembre) et environ sept semaines depuis le démarrage du projet en octobre jusqu'à la mise en production de WhatsApp et du téléphone : WhatsApp ouvert aux clients le 16 novembre et le téléphone le 20."
+
+#: nuevo (arreglos rápidos)
+msgid "Making of: cómo se construyó MACIA"
+msgstr "Making of : comment MACIA a été construite"
+
+#: nuevo (arreglos rápidos)
+msgid "El punto de partida"
+msgstr "Le point de départ"
+
+#: nuevo (arreglos rápidos)
+msgid "Cómo funciona por teléfono"
+msgstr "Comment ça marche au téléphone"
+
+#: nuevo (arreglos rápidos)
+msgid "Esto es lo que puede hacer durante la llamada:"
+msgstr "Voici ce qu'elle peut faire pendant l'appel :"
+
+#: nuevo (arreglos rápidos)
+msgid "Y por WhatsApp"
+msgstr "Et sur WhatsApp"
+
+#: nuevo (arreglos rápidos)
+msgid "Lo que no salió a la primera"
+msgstr "Ce qui n'a pas marché du premier coup"
+
+#: nuevo (arreglos rápidos)
+msgid "Quién hace qué"
+msgstr "Qui fait quoi"
+
+#: nuevo (arreglos rápidos)
+msgid "Cuánto se tardó"
+msgstr "Combien de temps ça a pris"
