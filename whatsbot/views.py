@@ -8,7 +8,7 @@ import requests
 from django.conf import settings
 from django.http import HttpResponse, HttpResponseForbidden, JsonResponse
 from django.views.decorators.csrf import csrf_exempt
-from helpdesk.views import client, SYSTEM_PROMPT
+from helpdesk.views import client, SYSTEM_PROMPT, es_intento_sospechoso
 from django.core.cache import cache
 
 from .models import Conversacion, Mensaje
@@ -152,6 +152,22 @@ def generar_respuesta(conversacion, texto_entrante):
         {'role': 'user' if m.direccion == Mensaje.ENTRANTE else 'assistant', 'content': m.texto}
         for m in historial
     ]
+
+    # Clasificador de seguridad (mismo que el chat web, con el historial como contexto).
+    # Tras 3 intentos sospechosos en 24 h se corta la conversacion sin llamar al modelo.
+    susp_key = f'whatsbot_susp_{conversacion.numero_cliente}'
+    if cache.get(susp_key, 0) >= 3:
+        return ("Por seguridad no puedo continuar esta conversación. Si necesita ayuda, "
+                "escríbanos desde el formulario: https://axxyss.com/es/contact/")
+    if es_intento_sospechoso(texto_entrante, historial_reciente=mensajes):
+        intentos = cache.get(susp_key, 0) + 1
+        cache.set(susp_key, intentos, timeout=86400)
+        logger.warning("Intento sospechoso #%s en whatsbot (%s): %s",
+                       intentos, conversacion.numero_cliente, texto_entrante[:100])
+        if intentos >= 3:
+            return ("Por seguridad no puedo continuar esta conversación. Si necesita ayuda, "
+                    "escríbanos desde el formulario: https://axxyss.com/es/contact/")
+
     mensajes.append({'role': 'user', 'content': texto_entrante})
 
     try:
