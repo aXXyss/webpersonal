@@ -1310,8 +1310,8 @@ msgid "Un caso real: MACIA en Martínez Abad Consultores"
 msgstr "A real case: MACIA at Martínez Abad Consultores"
 
 #: nuevo (arreglos rápidos)
-msgid "<b>MACIA</b> es el asistente que he desarrollado junto a <b><a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a></b>, una asesoría de Torrent (Valencia). Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita Wildix, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026."
-msgstr "<b>MACIA</b> is the assistant I developed together with <b><a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a></b>, an advisory firm in Torrent (Valencia). It serves their clients on WhatsApp and by phone, on top of their Wildix phone system, and passes calls to the team when appropriate. The voice assistant has been running since November 2026."
+msgid "<b>MACIA</b> es el asistente que he desarrollado junto a <b><a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a></b>, una asesoría de Torrent (Valencia). Atiende a sus clientes por WhatsApp y por teléfono, sobre su centralita IP, y pasa las llamadas al equipo cuando corresponde. El asistente de voz está en funcionamiento desde noviembre de 2026."
+msgstr "<b>MACIA</b> is the assistant I developed together with <b><a href='https://www.martinez-abad.es' target='_blank' rel='noopener'>Martínez Abad Consultores</a></b>, an advisory firm in Torrent (Valencia). It serves their clients on WhatsApp and by phone, on top of their IP phone system, and passes calls to the team when appropriate. The voice assistant has been running since November 2026."
 
 #: nuevo (arreglos rápidos)
 msgid "La parte técnica la desarrollo y la mantengo yo. Los textos y las respuestas los gestiona el propio despacho, y además me encargo de su web WordPress."
