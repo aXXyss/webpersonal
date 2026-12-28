@@ -692,23 +692,12 @@ msgid "Hablemos de su trazabilidad EUDR"
 msgstr "Parlons de votre traçabilité RDUE"
 
 #: templates/core/home.html:51
-msgid "Diciembre de 2026: la fecha ya está fijada"
-msgstr "Décembre 2026 : la date est déjà fixée"
+msgid "EUDR y madera: la fecha es el 30 de diciembre de 2026"
+msgstr "RDUE et bois : la date est le 30 décembre 2026"
 
 #: templates/core/home.html:53
-msgid ""
-"El Reglamento europeo contra la deforestación (<b>EUDR</b>) se aplica desde "
-"el <b>30 de diciembre de 2026</b> a medianas y grandes empresas, y desde el "
-"<b>30 de junio de 2027</b> a micro y pequeñas empresas. Exige "
-"geolocalización de la parcela de origen, evaluación de riesgos y declaración "
-"de diligencia debida para poder comercializar madera en la Unión Europea."
-msgstr ""
-"Le règlement européen sur la déforestation (<b>RDUE</b>, EUDR en anglais) "
-"s'applique à partir du <b>30 décembre 2026</b> aux moyennes et grandes "
-"entreprises, et à partir du <b>30 juin 2027</b> aux micro et petites "
-"entreprises. Il exige la géolocalisation de la parcelle d'origine, une "
-"évaluation des risques et une déclaration de diligence raisonnée pour "
-"pouvoir commercialiser du bois dans l'Union européenne."
+msgid "El Reglamento europeo contra la deforestación (<b>EUDR</b>) se aplica a partir del <b>30 de diciembre de 2026</b>, también a las micro y pequeñas empresas en el caso de la madera que ya cubría el reglamento europeo de la madera (EUTR). Exige geolocalización de la parcela de origen, evaluación de riesgos y una declaración de diligencia debida, que presenta quien introduce el producto por primera vez en el mercado de la Unión Europea."
+msgstr "Le règlement européen sur la déforestation (<b>RDUE</b>, EUDR en anglais) s'applique à partir du <b>30 décembre 2026</b>, y compris aux micro et petites entreprises pour le bois déjà couvert par le règlement sur le bois de l'Union européenne (RBUE). Il exige la géolocalisation de la parcelle d'origine, une évaluation des risques et une déclaration de diligence raisonnée, présentée par celui qui met le produit pour la première fois sur le marché de l'Union européenne."
 
 #: templates/core/home.html:55
 msgid ""
@@ -1260,8 +1249,8 @@ msgid "Desarrollo software de trazabilidad y gestión para la industria maderera
 msgstr "Je développe des logiciels de traçabilité et de gestion pour l'industrie du bois en Afrique centrale : suivi <b>GPS par grume</b>, de la parcelle à la scierie et à l'exportation. Systèmes en exploitation continue en République du Congo depuis 2006 et au Cameroun depuis 2013."
 
 #: nuevo (arreglos rápidos)
-msgid "El reglamento europeo contra la deforestación (EUDR) exige geolocalizar la parcela de origen y presentar una declaración de diligencia debida por cada lote. Se aplica desde el <b>30 de diciembre de 2026</b> a medianas y grandes empresas, y desde el <b>30 de junio de 2027</b> a micro y pequeñas empresas. También preparo la información para la certificación OLB."
-msgstr "Le règlement européen contre la déforestation (RDUE) impose de géolocaliser la parcelle d'origine et de présenter une déclaration de diligence raisonnée pour chaque lot. Il s'applique depuis le <b>30 décembre 2026</b> aux moyennes et grandes entreprises, et depuis le <b>30 juin 2027</b> aux micro et petites entreprises. Je prépare aussi les informations pour la certification OLB."
+msgid "El reglamento europeo contra la deforestación (EUDR) exige geolocalizar la parcela de origen de la madera. Quien la introduce en el mercado europeo presenta la declaración de diligencia debida, y los siguientes en la cadena conservan su número de referencia. Se aplica a partir del <b>30 de diciembre de 2026</b>, incluidas las micro y pequeñas empresas para la madera que ya cubría el EUTR. También preparo la información para la certificación OLB."
+msgstr "Le règlement européen contre la déforestation (RDUE) impose de géolocaliser la parcelle d'origine du bois. Celui qui le met sur le marché européen présente la déclaration de diligence raisonnée, et les acteurs suivants de la chaîne conservent son numéro de référence. Il s'applique à partir du <b>30 décembre 2026</b>, y compris aux micro et petites entreprises pour le bois déjà couvert par le RBUE. Je prépare aussi les informations pour la certification OLB."
 
 #: nuevo (arreglos rápidos)
 msgid "Gestión de combustible para el sector forestal, la construcción, la minería y el transporte, con instalación local y sin dependencia de internet. Actualmente en despliegue piloto en Congo y Camerún."

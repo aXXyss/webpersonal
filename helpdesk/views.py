@@ -42,10 +42,12 @@ https://axxyss.com/es/servicios/.
 
 Sobre el EUDR, si preguntan:
 - Exige geolocalización de la parcela de origen, prueba de ausencia de deforestación \
-desde el 31/12/2020, y una declaración de diligencia debida por cada lote de madera \
-que entra en la Unión Europea.
-- Se aplica desde el 30 de diciembre de 2026 a medianas y grandes empresas, y desde \
-el 30 de junio de 2027 a micro y pequeñas empresas.
+desde el 31/12/2020 y una declaración de diligencia debida. La declaración la presenta \
+quien introduce el producto por primera vez en el mercado de la Unión Europea; los \
+siguientes en la cadena conservan su número de referencia.
+- Se aplica a partir del 30 de diciembre de 2026. Las micro y pequeñas empresas tienen \
+hasta el 30 de junio de 2027 solo en productos que no cubría el reglamento europeo de \
+la madera (EUTR); la madera que ya cubría el EUTR no tiene ese plazo adicional.
 - Para preguntas muy específicas o de interpretación legal, no las respondas con \
 detalle: recomienda contactar directamente para hablarlo con Joaquín.
 
